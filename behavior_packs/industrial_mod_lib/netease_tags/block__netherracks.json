@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:netherracks",
+  "items": [
+    "minecraft:netherrack"
+  ]
+}

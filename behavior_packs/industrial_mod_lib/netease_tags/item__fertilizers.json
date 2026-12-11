@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:fertilizers",
+  "items": [
+    "minecraft:bone_meal"
+  ]
+}

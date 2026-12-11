@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:ingots/iron",
+  "items": [
+    "iml_tag_example:sample_iron_ingot"
+  ]
+}

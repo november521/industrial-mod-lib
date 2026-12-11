@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:ore_rates/sparse",
+  "items": [
+    "minecraft:nether_gold_ore"
+  ]
+}

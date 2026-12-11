@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:obsidians/normal",
+  "items": [
+    "minecraft:obsidian"
+  ]
+}

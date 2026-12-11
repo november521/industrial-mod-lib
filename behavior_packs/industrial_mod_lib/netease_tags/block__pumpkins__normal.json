@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:pumpkins/normal",
+  "items": [
+    "minecraft:pumpkin"
+  ]
+}

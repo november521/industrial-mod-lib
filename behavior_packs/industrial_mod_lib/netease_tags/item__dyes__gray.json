@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:dyes/gray",
+  "items": [
+    "minecraft:gray_dye"
+  ]
+}

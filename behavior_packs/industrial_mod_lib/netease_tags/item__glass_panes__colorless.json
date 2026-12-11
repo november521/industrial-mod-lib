@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:glass_panes/colorless",
+  "items": [
+    "minecraft:glass_pane"
+  ]
+}

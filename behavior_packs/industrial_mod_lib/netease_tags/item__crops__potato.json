@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:crops/potato",
+  "items": [
+    "minecraft:potato"
+  ]
+}

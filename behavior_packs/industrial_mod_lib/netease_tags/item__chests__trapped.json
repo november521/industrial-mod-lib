@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:chests/trapped",
+  "items": [
+    "minecraft:trapped_chest"
+  ]
+}

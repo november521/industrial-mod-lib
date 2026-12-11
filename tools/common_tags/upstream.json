@@ -1,0 +1,3800 @@
+{
+  "source": {
+    "repository": "https://github.com/neoforged/NeoForge",
+    "commit": "2ffbdab6d4ef41bce895fbeb14cca0795af239f0",
+    "minecraft": "1.21.1",
+    "minecraft_client_sha1": "30c73b1c5da787909b2f73340419fdf13b9def88",
+    "declarations": "src/main/java/net/neoforged/neoforge/common/Tags.java",
+    "audit": {
+      "block": {
+        "generated_common": 115,
+        "declared_common": 115,
+        "declaration_only": [],
+        "data_only": [],
+        "dependencies": [
+          "minecraft:coal_ores",
+          "minecraft:copper_ores",
+          "minecraft:diamond_ores",
+          "minecraft:emerald_ores",
+          "minecraft:gold_ores",
+          "minecraft:iron_ores",
+          "minecraft:lapis_ores",
+          "minecraft:redstone_ores",
+          "minecraft:wooden_fences"
+        ]
+      },
+      "item": {
+        "generated_common": 243,
+        "declared_common": 245,
+        "declaration_only": [
+          "c:drink_containing/bottle",
+          "c:drink_containing/bucket"
+        ],
+        "data_only": [],
+        "dependencies": [
+          "minecraft:armadillo_food",
+          "minecraft:axes",
+          "minecraft:axolotl_food",
+          "minecraft:bee_food",
+          "minecraft:camel_food",
+          "minecraft:cat_food",
+          "minecraft:chest_armor",
+          "minecraft:chicken_food",
+          "minecraft:coal_ores",
+          "minecraft:copper_ores",
+          "minecraft:cow_food",
+          "minecraft:diamond_ores",
+          "minecraft:emerald_ores",
+          "minecraft:enchantable/armor",
+          "minecraft:enchantable/bow",
+          "minecraft:enchantable/chest_armor",
+          "minecraft:enchantable/crossbow",
+          "minecraft:enchantable/durability",
+          "minecraft:enchantable/equippable",
+          "minecraft:enchantable/fire_aspect",
+          "minecraft:enchantable/fishing",
+          "minecraft:enchantable/foot_armor",
+          "minecraft:enchantable/head_armor",
+          "minecraft:enchantable/leg_armor",
+          "minecraft:enchantable/mace",
+          "minecraft:enchantable/mining",
+          "minecraft:enchantable/mining_loot",
+          "minecraft:enchantable/sharp_weapon",
+          "minecraft:enchantable/sword",
+          "minecraft:enchantable/trident",
+          "minecraft:enchantable/vanishing",
+          "minecraft:enchantable/weapon",
+          "minecraft:flowers",
+          "minecraft:foot_armor",
+          "minecraft:fox_food",
+          "minecraft:frog_food",
+          "minecraft:goat_food",
+          "minecraft:gold_ores",
+          "minecraft:head_armor",
+          "minecraft:hoes",
+          "minecraft:hoglin_food",
+          "minecraft:horse_food",
+          "minecraft:iron_ores",
+          "minecraft:lapis_ores",
+          "minecraft:leg_armor",
+          "minecraft:llama_food",
+          "minecraft:meat",
+          "minecraft:ocelot_food",
+          "minecraft:panda_food",
+          "minecraft:parrot_food",
+          "minecraft:pickaxes",
+          "minecraft:pig_food",
+          "minecraft:piglin_food",
+          "minecraft:rabbit_food",
+          "minecraft:redstone_ores",
+          "minecraft:sheep_food",
+          "minecraft:shovels",
+          "minecraft:skulls",
+          "minecraft:small_flowers",
+          "minecraft:sniffer_food",
+          "minecraft:strider_food",
+          "minecraft:swords",
+          "minecraft:tall_flowers",
+          "minecraft:turtle_food",
+          "minecraft:wolf_food",
+          "minecraft:wooden_fences"
+        ]
+      }
+    }
+  },
+  "tags": {
+    "block": {
+      "c:barrels": [
+        "#c:barrels/wooden",
+        {
+          "id": "#forge:barrels",
+          "required": false
+        }
+      ],
+      "c:barrels/wooden": [
+        "minecraft:barrel",
+        {
+          "id": "#forge:barrels/wooden",
+          "required": false
+        }
+      ],
+      "c:bookshelves": [
+        "minecraft:bookshelf",
+        {
+          "id": "#forge:bookshelves",
+          "required": false
+        }
+      ],
+      "c:budding_blocks": [
+        "minecraft:budding_amethyst"
+      ],
+      "c:buds": [
+        "minecraft:small_amethyst_bud",
+        "minecraft:medium_amethyst_bud",
+        "minecraft:large_amethyst_bud"
+      ],
+      "c:chains": [
+        "minecraft:chain"
+      ],
+      "c:chests": [
+        "#c:chests/ender",
+        "#c:chests/trapped",
+        "#c:chests/wooden",
+        {
+          "id": "#forge:chests",
+          "required": false
+        }
+      ],
+      "c:chests/ender": [
+        "minecraft:ender_chest",
+        {
+          "id": "#forge:chests/ender",
+          "required": false
+        }
+      ],
+      "c:chests/trapped": [
+        "minecraft:trapped_chest",
+        {
+          "id": "#forge:chests/trapped",
+          "required": false
+        }
+      ],
+      "c:chests/wooden": [
+        "minecraft:chest",
+        "minecraft:trapped_chest",
+        {
+          "id": "#forge:chests/wooden",
+          "required": false
+        }
+      ],
+      "c:clusters": [
+        "minecraft:amethyst_cluster"
+      ],
+      "c:cobblestones": [
+        "#c:cobblestones/normal",
+        "#c:cobblestones/infested",
+        "#c:cobblestones/mossy",
+        "#c:cobblestones/deepslate",
+        {
+          "id": "#forge:cobblestone",
+          "required": false
+        }
+      ],
+      "c:cobblestones/deepslate": [
+        "minecraft:cobbled_deepslate",
+        {
+          "id": "#forge:cobblestone/deepslate",
+          "required": false
+        }
+      ],
+      "c:cobblestones/infested": [
+        "minecraft:infested_cobblestone",
+        {
+          "id": "#forge:cobblestone/infested",
+          "required": false
+        }
+      ],
+      "c:cobblestones/mossy": [
+        "minecraft:mossy_cobblestone",
+        {
+          "id": "#forge:cobblestone/mossy",
+          "required": false
+        }
+      ],
+      "c:cobblestones/normal": [
+        "minecraft:cobblestone",
+        {
+          "id": "#forge:cobblestone/normal",
+          "required": false
+        }
+      ],
+      "c:concretes": [
+        "minecraft:white_concrete",
+        "minecraft:orange_concrete",
+        "minecraft:magenta_concrete",
+        "minecraft:light_blue_concrete",
+        "minecraft:yellow_concrete",
+        "minecraft:lime_concrete",
+        "minecraft:pink_concrete",
+        "minecraft:gray_concrete",
+        "minecraft:light_gray_concrete",
+        "minecraft:cyan_concrete",
+        "minecraft:purple_concrete",
+        "minecraft:blue_concrete",
+        "minecraft:brown_concrete",
+        "minecraft:green_concrete",
+        "minecraft:red_concrete",
+        "minecraft:black_concrete"
+      ],
+      "c:dyed": [
+        "#c:dyed/white",
+        "#c:dyed/orange",
+        "#c:dyed/magenta",
+        "#c:dyed/light_blue",
+        "#c:dyed/yellow",
+        "#c:dyed/lime",
+        "#c:dyed/pink",
+        "#c:dyed/gray",
+        "#c:dyed/light_gray",
+        "#c:dyed/cyan",
+        "#c:dyed/purple",
+        "#c:dyed/blue",
+        "#c:dyed/brown",
+        "#c:dyed/green",
+        "#c:dyed/red",
+        "#c:dyed/black"
+      ],
+      "c:dyed/black": [
+        "minecraft:black_banner",
+        "minecraft:black_bed",
+        "minecraft:black_candle",
+        "minecraft:black_carpet",
+        "minecraft:black_concrete",
+        "minecraft:black_concrete_powder",
+        "minecraft:black_glazed_terracotta",
+        "minecraft:black_shulker_box",
+        "minecraft:black_stained_glass",
+        "minecraft:black_stained_glass_pane",
+        "minecraft:black_terracotta",
+        "minecraft:black_wall_banner",
+        "minecraft:black_wool",
+        {
+          "id": "#forge:glass/black",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/black",
+          "required": false
+        }
+      ],
+      "c:dyed/blue": [
+        "minecraft:blue_banner",
+        "minecraft:blue_bed",
+        "minecraft:blue_candle",
+        "minecraft:blue_carpet",
+        "minecraft:blue_concrete",
+        "minecraft:blue_concrete_powder",
+        "minecraft:blue_glazed_terracotta",
+        "minecraft:blue_shulker_box",
+        "minecraft:blue_stained_glass",
+        "minecraft:blue_stained_glass_pane",
+        "minecraft:blue_terracotta",
+        "minecraft:blue_wall_banner",
+        "minecraft:blue_wool",
+        {
+          "id": "#forge:glass/blue",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/blue",
+          "required": false
+        }
+      ],
+      "c:dyed/brown": [
+        "minecraft:brown_banner",
+        "minecraft:brown_bed",
+        "minecraft:brown_candle",
+        "minecraft:brown_carpet",
+        "minecraft:brown_concrete",
+        "minecraft:brown_concrete_powder",
+        "minecraft:brown_glazed_terracotta",
+        "minecraft:brown_shulker_box",
+        "minecraft:brown_stained_glass",
+        "minecraft:brown_stained_glass_pane",
+        "minecraft:brown_terracotta",
+        "minecraft:brown_wall_banner",
+        "minecraft:brown_wool",
+        {
+          "id": "#forge:glass/brown",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/brown",
+          "required": false
+        }
+      ],
+      "c:dyed/cyan": [
+        "minecraft:cyan_banner",
+        "minecraft:cyan_bed",
+        "minecraft:cyan_candle",
+        "minecraft:cyan_carpet",
+        "minecraft:cyan_concrete",
+        "minecraft:cyan_concrete_powder",
+        "minecraft:cyan_glazed_terracotta",
+        "minecraft:cyan_shulker_box",
+        "minecraft:cyan_stained_glass",
+        "minecraft:cyan_stained_glass_pane",
+        "minecraft:cyan_terracotta",
+        "minecraft:cyan_wall_banner",
+        "minecraft:cyan_wool",
+        {
+          "id": "#forge:glass/cyan",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/cyan",
+          "required": false
+        }
+      ],
+      "c:dyed/gray": [
+        "minecraft:gray_banner",
+        "minecraft:gray_bed",
+        "minecraft:gray_candle",
+        "minecraft:gray_carpet",
+        "minecraft:gray_concrete",
+        "minecraft:gray_concrete_powder",
+        "minecraft:gray_glazed_terracotta",
+        "minecraft:gray_shulker_box",
+        "minecraft:gray_stained_glass",
+        "minecraft:gray_stained_glass_pane",
+        "minecraft:gray_terracotta",
+        "minecraft:gray_wall_banner",
+        "minecraft:gray_wool",
+        {
+          "id": "#forge:glass/gray",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/gray",
+          "required": false
+        }
+      ],
+      "c:dyed/green": [
+        "minecraft:green_banner",
+        "minecraft:green_bed",
+        "minecraft:green_candle",
+        "minecraft:green_carpet",
+        "minecraft:green_concrete",
+        "minecraft:green_concrete_powder",
+        "minecraft:green_glazed_terracotta",
+        "minecraft:green_shulker_box",
+        "minecraft:green_stained_glass",
+        "minecraft:green_stained_glass_pane",
+        "minecraft:green_terracotta",
+        "minecraft:green_wall_banner",
+        "minecraft:green_wool",
+        {
+          "id": "#forge:glass/green",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/green",
+          "required": false
+        }
+      ],
+      "c:dyed/light_blue": [
+        "minecraft:light_blue_banner",
+        "minecraft:light_blue_bed",
+        "minecraft:light_blue_candle",
+        "minecraft:light_blue_carpet",
+        "minecraft:light_blue_concrete",
+        "minecraft:light_blue_concrete_powder",
+        "minecraft:light_blue_glazed_terracotta",
+        "minecraft:light_blue_shulker_box",
+        "minecraft:light_blue_stained_glass",
+        "minecraft:light_blue_stained_glass_pane",
+        "minecraft:light_blue_terracotta",
+        "minecraft:light_blue_wall_banner",
+        "minecraft:light_blue_wool",
+        {
+          "id": "#forge:glass/light_blue",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/light_blue",
+          "required": false
+        }
+      ],
+      "c:dyed/light_gray": [
+        "minecraft:light_gray_banner",
+        "minecraft:light_gray_bed",
+        "minecraft:light_gray_candle",
+        "minecraft:light_gray_carpet",
+        "minecraft:light_gray_concrete",
+        "minecraft:light_gray_concrete_powder",
+        "minecraft:light_gray_glazed_terracotta",
+        "minecraft:light_gray_shulker_box",
+        "minecraft:light_gray_stained_glass",
+        "minecraft:light_gray_stained_glass_pane",
+        "minecraft:light_gray_terracotta",
+        "minecraft:light_gray_wall_banner",
+        "minecraft:light_gray_wool",
+        {
+          "id": "#forge:glass/light_gray",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/light_gray",
+          "required": false
+        }
+      ],
+      "c:dyed/lime": [
+        "minecraft:lime_banner",
+        "minecraft:lime_bed",
+        "minecraft:lime_candle",
+        "minecraft:lime_carpet",
+        "minecraft:lime_concrete",
+        "minecraft:lime_concrete_powder",
+        "minecraft:lime_glazed_terracotta",
+        "minecraft:lime_shulker_box",
+        "minecraft:lime_stained_glass",
+        "minecraft:lime_stained_glass_pane",
+        "minecraft:lime_terracotta",
+        "minecraft:lime_wall_banner",
+        "minecraft:lime_wool",
+        {
+          "id": "#forge:glass/lime",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/lime",
+          "required": false
+        }
+      ],
+      "c:dyed/magenta": [
+        "minecraft:magenta_banner",
+        "minecraft:magenta_bed",
+        "minecraft:magenta_candle",
+        "minecraft:magenta_carpet",
+        "minecraft:magenta_concrete",
+        "minecraft:magenta_concrete_powder",
+        "minecraft:magenta_glazed_terracotta",
+        "minecraft:magenta_shulker_box",
+        "minecraft:magenta_stained_glass",
+        "minecraft:magenta_stained_glass_pane",
+        "minecraft:magenta_terracotta",
+        "minecraft:magenta_wall_banner",
+        "minecraft:magenta_wool",
+        {
+          "id": "#forge:glass/magenta",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/magenta",
+          "required": false
+        },
+        {
+          "id": "#forge:glass/magenta",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/magenta",
+          "required": false
+        }
+      ],
+      "c:dyed/orange": [
+        "minecraft:orange_banner",
+        "minecraft:orange_bed",
+        "minecraft:orange_candle",
+        "minecraft:orange_carpet",
+        "minecraft:orange_concrete",
+        "minecraft:orange_concrete_powder",
+        "minecraft:orange_glazed_terracotta",
+        "minecraft:orange_shulker_box",
+        "minecraft:orange_stained_glass",
+        "minecraft:orange_stained_glass_pane",
+        "minecraft:orange_terracotta",
+        "minecraft:orange_wall_banner",
+        "minecraft:orange_wool",
+        {
+          "id": "#forge:glass/orange",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/orange",
+          "required": false
+        }
+      ],
+      "c:dyed/pink": [
+        "minecraft:pink_banner",
+        "minecraft:pink_bed",
+        "minecraft:pink_candle",
+        "minecraft:pink_carpet",
+        "minecraft:pink_concrete",
+        "minecraft:pink_concrete_powder",
+        "minecraft:pink_glazed_terracotta",
+        "minecraft:pink_shulker_box",
+        "minecraft:pink_stained_glass",
+        "minecraft:pink_stained_glass_pane",
+        "minecraft:pink_terracotta",
+        "minecraft:pink_wall_banner",
+        "minecraft:pink_wool",
+        {
+          "id": "#forge:glass/pink",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/pink",
+          "required": false
+        }
+      ],
+      "c:dyed/purple": [
+        "minecraft:purple_banner",
+        "minecraft:purple_bed",
+        "minecraft:purple_candle",
+        "minecraft:purple_carpet",
+        "minecraft:purple_concrete",
+        "minecraft:purple_concrete_powder",
+        "minecraft:purple_glazed_terracotta",
+        "minecraft:purple_shulker_box",
+        "minecraft:purple_stained_glass",
+        "minecraft:purple_stained_glass_pane",
+        "minecraft:purple_terracotta",
+        "minecraft:purple_wall_banner",
+        "minecraft:purple_wool",
+        {
+          "id": "#forge:glass/purple",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/purple",
+          "required": false
+        }
+      ],
+      "c:dyed/red": [
+        "minecraft:red_banner",
+        "minecraft:red_bed",
+        "minecraft:red_candle",
+        "minecraft:red_carpet",
+        "minecraft:red_concrete",
+        "minecraft:red_concrete_powder",
+        "minecraft:red_glazed_terracotta",
+        "minecraft:red_shulker_box",
+        "minecraft:red_stained_glass",
+        "minecraft:red_stained_glass_pane",
+        "minecraft:red_terracotta",
+        "minecraft:red_wall_banner",
+        "minecraft:red_wool",
+        {
+          "id": "#forge:glass/red",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/red",
+          "required": false
+        }
+      ],
+      "c:dyed/white": [
+        "minecraft:white_banner",
+        "minecraft:white_bed",
+        "minecraft:white_candle",
+        "minecraft:white_carpet",
+        "minecraft:white_concrete",
+        "minecraft:white_concrete_powder",
+        "minecraft:white_glazed_terracotta",
+        "minecraft:white_shulker_box",
+        "minecraft:white_stained_glass",
+        "minecraft:white_stained_glass_pane",
+        "minecraft:white_terracotta",
+        "minecraft:white_wall_banner",
+        "minecraft:white_wool",
+        {
+          "id": "#forge:glass/white",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/white",
+          "required": false
+        }
+      ],
+      "c:dyed/yellow": [
+        "minecraft:yellow_banner",
+        "minecraft:yellow_bed",
+        "minecraft:yellow_candle",
+        "minecraft:yellow_carpet",
+        "minecraft:yellow_concrete",
+        "minecraft:yellow_concrete_powder",
+        "minecraft:yellow_glazed_terracotta",
+        "minecraft:yellow_shulker_box",
+        "minecraft:yellow_stained_glass",
+        "minecraft:yellow_stained_glass_pane",
+        "minecraft:yellow_terracotta",
+        "minecraft:yellow_wall_banner",
+        "minecraft:yellow_wool",
+        {
+          "id": "#forge:glass/yellow",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/yellow",
+          "required": false
+        }
+      ],
+      "c:end_stones": [
+        "minecraft:end_stone",
+        {
+          "id": "#forge:end_stones",
+          "required": false
+        }
+      ],
+      "c:fence_gates": [
+        "#c:fence_gates/wooden",
+        {
+          "id": "#forge:fence_gates",
+          "required": false
+        }
+      ],
+      "c:fence_gates/wooden": [
+        "minecraft:oak_fence_gate",
+        "minecraft:spruce_fence_gate",
+        "minecraft:birch_fence_gate",
+        "minecraft:jungle_fence_gate",
+        "minecraft:acacia_fence_gate",
+        "minecraft:dark_oak_fence_gate",
+        "minecraft:crimson_fence_gate",
+        "minecraft:warped_fence_gate",
+        "minecraft:mangrove_fence_gate",
+        "minecraft:bamboo_fence_gate",
+        "minecraft:cherry_fence_gate",
+        {
+          "id": "#forge:fence_gates/wooden",
+          "required": false
+        }
+      ],
+      "c:fences": [
+        "#c:fences/nether_brick",
+        "#c:fences/wooden",
+        {
+          "id": "#forge:fences",
+          "required": false
+        }
+      ],
+      "c:fences/nether_brick": [
+        "minecraft:nether_brick_fence",
+        {
+          "id": "#forge:fences/nether_brick",
+          "required": false
+        }
+      ],
+      "c:fences/wooden": [
+        "#minecraft:wooden_fences",
+        {
+          "id": "#forge:fences/wooden",
+          "required": false
+        }
+      ],
+      "c:glass_blocks": [
+        "#c:glass_blocks/colorless",
+        "#c:glass_blocks/cheap",
+        "#c:glass_blocks/tinted",
+        {
+          "id": "#forge:glass",
+          "required": false
+        }
+      ],
+      "c:glass_blocks/cheap": [
+        "minecraft:glass",
+        "minecraft:white_stained_glass",
+        "minecraft:orange_stained_glass",
+        "minecraft:magenta_stained_glass",
+        "minecraft:light_blue_stained_glass",
+        "minecraft:yellow_stained_glass",
+        "minecraft:lime_stained_glass",
+        "minecraft:pink_stained_glass",
+        "minecraft:gray_stained_glass",
+        "minecraft:light_gray_stained_glass",
+        "minecraft:cyan_stained_glass",
+        "minecraft:purple_stained_glass",
+        "minecraft:blue_stained_glass",
+        "minecraft:brown_stained_glass",
+        "minecraft:green_stained_glass",
+        "minecraft:red_stained_glass",
+        "minecraft:black_stained_glass",
+        {
+          "id": "#forge:glass_silica",
+          "required": false
+        }
+      ],
+      "c:glass_blocks/colorless": [
+        "minecraft:glass",
+        {
+          "id": "#forge:glass_colorless",
+          "required": false
+        }
+      ],
+      "c:glass_blocks/tinted": [
+        "minecraft:tinted_glass",
+        {
+          "id": "#forge:glass_tinted",
+          "required": false
+        }
+      ],
+      "c:glass_panes": [
+        "#c:glass_panes/colorless",
+        "minecraft:white_stained_glass_pane",
+        "minecraft:orange_stained_glass_pane",
+        "minecraft:magenta_stained_glass_pane",
+        "minecraft:light_blue_stained_glass_pane",
+        "minecraft:yellow_stained_glass_pane",
+        "minecraft:lime_stained_glass_pane",
+        "minecraft:pink_stained_glass_pane",
+        "minecraft:gray_stained_glass_pane",
+        "minecraft:light_gray_stained_glass_pane",
+        "minecraft:cyan_stained_glass_pane",
+        "minecraft:purple_stained_glass_pane",
+        "minecraft:blue_stained_glass_pane",
+        "minecraft:brown_stained_glass_pane",
+        "minecraft:green_stained_glass_pane",
+        "minecraft:red_stained_glass_pane",
+        "minecraft:black_stained_glass_pane"
+      ],
+      "c:glass_panes/colorless": [
+        "minecraft:glass_pane",
+        {
+          "id": "#forge:glass_panes_colorless",
+          "required": false
+        }
+      ],
+      "c:glazed_terracottas": [
+        "minecraft:white_glazed_terracotta",
+        "minecraft:orange_glazed_terracotta",
+        "minecraft:magenta_glazed_terracotta",
+        "minecraft:light_blue_glazed_terracotta",
+        "minecraft:yellow_glazed_terracotta",
+        "minecraft:lime_glazed_terracotta",
+        "minecraft:pink_glazed_terracotta",
+        "minecraft:gray_glazed_terracotta",
+        "minecraft:light_gray_glazed_terracotta",
+        "minecraft:cyan_glazed_terracotta",
+        "minecraft:purple_glazed_terracotta",
+        "minecraft:blue_glazed_terracotta",
+        "minecraft:brown_glazed_terracotta",
+        "minecraft:green_glazed_terracotta",
+        "minecraft:red_glazed_terracotta",
+        "minecraft:black_glazed_terracotta"
+      ],
+      "c:gravels": [
+        "minecraft:gravel",
+        {
+          "id": "#forge:gravel",
+          "required": false
+        }
+      ],
+      "c:hidden_from_recipe_viewers": [],
+      "c:netherracks": [
+        "minecraft:netherrack",
+        {
+          "id": "#forge:netherrack",
+          "required": false
+        }
+      ],
+      "c:obsidians": [
+        "#c:obsidians/normal",
+        "#c:obsidians/crying",
+        {
+          "id": "#forge:obsidian",
+          "required": false
+        }
+      ],
+      "c:obsidians/crying": [
+        "minecraft:crying_obsidian"
+      ],
+      "c:obsidians/normal": [
+        "minecraft:obsidian"
+      ],
+      "c:ore_bearing_ground/deepslate": [
+        "minecraft:deepslate",
+        {
+          "id": "#forge:ore_bearing_ground/deepslate",
+          "required": false
+        }
+      ],
+      "c:ore_bearing_ground/netherrack": [
+        "minecraft:netherrack",
+        {
+          "id": "#forge:ore_bearing_ground/netherrack",
+          "required": false
+        }
+      ],
+      "c:ore_bearing_ground/stone": [
+        "minecraft:stone",
+        {
+          "id": "#forge:ore_bearing_ground/stone",
+          "required": false
+        }
+      ],
+      "c:ore_rates/dense": [
+        "minecraft:copper_ore",
+        "minecraft:deepslate_copper_ore",
+        "minecraft:deepslate_lapis_ore",
+        "minecraft:deepslate_redstone_ore",
+        "minecraft:lapis_ore",
+        "minecraft:redstone_ore",
+        {
+          "id": "#forge:ore_rates/dense",
+          "required": false
+        }
+      ],
+      "c:ore_rates/singular": [
+        "minecraft:ancient_debris",
+        "minecraft:coal_ore",
+        "minecraft:deepslate_coal_ore",
+        "minecraft:deepslate_diamond_ore",
+        "minecraft:deepslate_emerald_ore",
+        "minecraft:deepslate_gold_ore",
+        "minecraft:deepslate_iron_ore",
+        "minecraft:diamond_ore",
+        "minecraft:emerald_ore",
+        "minecraft:gold_ore",
+        "minecraft:iron_ore",
+        "minecraft:nether_quartz_ore",
+        {
+          "id": "#forge:ore_rates/singular",
+          "required": false
+        }
+      ],
+      "c:ore_rates/sparse": [
+        "minecraft:nether_gold_ore",
+        {
+          "id": "#forge:ore_rates/sparse",
+          "required": false
+        }
+      ],
+      "c:ores": [
+        "#c:ores/coal",
+        "#c:ores/copper",
+        "#c:ores/diamond",
+        "#c:ores/emerald",
+        "#c:ores/gold",
+        "#c:ores/iron",
+        "#c:ores/lapis",
+        "#c:ores/netherite_scrap",
+        "#c:ores/redstone",
+        "#c:ores/quartz",
+        {
+          "id": "#forge:ores",
+          "required": false
+        }
+      ],
+      "c:ores/coal": [
+        "#minecraft:coal_ores",
+        {
+          "id": "#forge:ores/coal",
+          "required": false
+        }
+      ],
+      "c:ores/copper": [
+        "#minecraft:copper_ores",
+        {
+          "id": "#forge:ores/copper",
+          "required": false
+        }
+      ],
+      "c:ores/diamond": [
+        "#minecraft:diamond_ores",
+        {
+          "id": "#forge:ores/diamond",
+          "required": false
+        }
+      ],
+      "c:ores/emerald": [
+        "#minecraft:emerald_ores",
+        {
+          "id": "#forge:ores/emerald",
+          "required": false
+        }
+      ],
+      "c:ores/gold": [
+        "#minecraft:gold_ores",
+        {
+          "id": "#forge:ores/gold",
+          "required": false
+        }
+      ],
+      "c:ores/iron": [
+        "#minecraft:iron_ores",
+        {
+          "id": "#forge:ores/iron",
+          "required": false
+        }
+      ],
+      "c:ores/lapis": [
+        "#minecraft:lapis_ores",
+        {
+          "id": "#forge:ores/lapis",
+          "required": false
+        }
+      ],
+      "c:ores/netherite_scrap": [
+        "minecraft:ancient_debris",
+        {
+          "id": "#forge:ores/netherite_scrap",
+          "required": false
+        }
+      ],
+      "c:ores/quartz": [
+        "minecraft:nether_quartz_ore",
+        {
+          "id": "#forge:ores/quartz",
+          "required": false
+        }
+      ],
+      "c:ores/redstone": [
+        "#minecraft:redstone_ores",
+        {
+          "id": "#forge:ores/redstone",
+          "required": false
+        }
+      ],
+      "c:ores_in_ground/deepslate": [
+        "minecraft:deepslate_coal_ore",
+        "minecraft:deepslate_copper_ore",
+        "minecraft:deepslate_diamond_ore",
+        "minecraft:deepslate_emerald_ore",
+        "minecraft:deepslate_gold_ore",
+        "minecraft:deepslate_iron_ore",
+        "minecraft:deepslate_lapis_ore",
+        "minecraft:deepslate_redstone_ore",
+        {
+          "id": "#forge:ores_in_ground/deepslate",
+          "required": false
+        }
+      ],
+      "c:ores_in_ground/netherrack": [
+        "minecraft:nether_gold_ore",
+        "minecraft:nether_quartz_ore",
+        {
+          "id": "#forge:ores_in_ground/netherrack",
+          "required": false
+        }
+      ],
+      "c:ores_in_ground/stone": [
+        "minecraft:coal_ore",
+        "minecraft:copper_ore",
+        "minecraft:diamond_ore",
+        "minecraft:emerald_ore",
+        "minecraft:gold_ore",
+        "minecraft:iron_ore",
+        "minecraft:lapis_ore",
+        "minecraft:redstone_ore",
+        {
+          "id": "#forge:ores_in_ground/stone",
+          "required": false
+        }
+      ],
+      "c:player_workstations/crafting_tables": [
+        "minecraft:crafting_table"
+      ],
+      "c:player_workstations/furnaces": [
+        "minecraft:furnace"
+      ],
+      "c:pumpkins": [
+        "#c:pumpkins/normal",
+        "#c:pumpkins/carved",
+        "#c:pumpkins/jack_o_lanterns"
+      ],
+      "c:pumpkins/carved": [
+        "minecraft:carved_pumpkin"
+      ],
+      "c:pumpkins/jack_o_lanterns": [
+        "minecraft:jack_o_lantern"
+      ],
+      "c:pumpkins/normal": [
+        "minecraft:pumpkin"
+      ],
+      "c:relocation_not_supported": [
+        {
+          "id": "#forge:relocation_not_supported",
+          "required": false
+        },
+        {
+          "id": "#forge:immovable",
+          "required": false
+        }
+      ],
+      "c:ropes": [],
+      "c:sands": [
+        "#c:sands/colorless",
+        "#c:sands/red",
+        {
+          "id": "#forge:sand",
+          "required": false
+        }
+      ],
+      "c:sands/colorless": [
+        "minecraft:sand",
+        {
+          "id": "#forge:sand/colorless",
+          "required": false
+        }
+      ],
+      "c:sands/red": [
+        "minecraft:red_sand",
+        {
+          "id": "#forge:sand/red",
+          "required": false
+        }
+      ],
+      "c:sandstone/blocks": [
+        "#c:sandstone/red_blocks",
+        "#c:sandstone/uncolored_blocks",
+        {
+          "id": "#forge:sandstone",
+          "required": false
+        }
+      ],
+      "c:sandstone/red_blocks": [
+        "minecraft:red_sandstone",
+        "minecraft:cut_red_sandstone",
+        "minecraft:chiseled_red_sandstone",
+        "minecraft:smooth_red_sandstone"
+      ],
+      "c:sandstone/red_slabs": [
+        "minecraft:red_sandstone_slab",
+        "minecraft:cut_red_sandstone_slab",
+        "minecraft:smooth_red_sandstone_slab"
+      ],
+      "c:sandstone/red_stairs": [
+        "minecraft:red_sandstone_stairs",
+        "minecraft:smooth_red_sandstone_stairs"
+      ],
+      "c:sandstone/slabs": [
+        "#c:sandstone/red_slabs",
+        "#c:sandstone/uncolored_slabs"
+      ],
+      "c:sandstone/stairs": [
+        "#c:sandstone/red_stairs",
+        "#c:sandstone/uncolored_stairs"
+      ],
+      "c:sandstone/uncolored_blocks": [
+        "minecraft:sandstone",
+        "minecraft:cut_sandstone",
+        "minecraft:chiseled_sandstone",
+        "minecraft:smooth_sandstone"
+      ],
+      "c:sandstone/uncolored_slabs": [
+        "minecraft:sandstone_slab",
+        "minecraft:cut_sandstone_slab",
+        "minecraft:smooth_sandstone_slab"
+      ],
+      "c:sandstone/uncolored_stairs": [
+        "minecraft:sandstone_stairs",
+        "minecraft:smooth_sandstone_stairs"
+      ],
+      "c:skulls": [
+        "minecraft:skeleton_skull",
+        "minecraft:skeleton_wall_skull",
+        "minecraft:wither_skeleton_skull",
+        "minecraft:wither_skeleton_wall_skull",
+        "minecraft:player_head",
+        "minecraft:player_wall_head",
+        "minecraft:zombie_head",
+        "minecraft:zombie_wall_head",
+        "minecraft:creeper_head",
+        "minecraft:creeper_wall_head",
+        "minecraft:piglin_head",
+        "minecraft:piglin_wall_head",
+        "minecraft:dragon_head",
+        "minecraft:dragon_wall_head"
+      ],
+      "c:stones": [
+        "minecraft:andesite",
+        "minecraft:diorite",
+        "minecraft:granite",
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:tuff",
+        {
+          "id": "#forge:stone",
+          "required": false
+        }
+      ],
+      "c:storage_blocks": [
+        "#c:storage_blocks/bone_meal",
+        "#c:storage_blocks/coal",
+        "#c:storage_blocks/copper",
+        "#c:storage_blocks/diamond",
+        "#c:storage_blocks/dried_kelp",
+        "#c:storage_blocks/emerald",
+        "#c:storage_blocks/gold",
+        "#c:storage_blocks/iron",
+        "#c:storage_blocks/lapis",
+        "#c:storage_blocks/netherite",
+        "#c:storage_blocks/raw_copper",
+        "#c:storage_blocks/raw_gold",
+        "#c:storage_blocks/raw_iron",
+        "#c:storage_blocks/redstone",
+        "#c:storage_blocks/slime",
+        "#c:storage_blocks/wheat",
+        {
+          "id": "#forge:storage_blocks",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/bone_meal": [
+        "minecraft:bone_block"
+      ],
+      "c:storage_blocks/coal": [
+        "minecraft:coal_block",
+        {
+          "id": "#forge:storage_blocks/coal",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/copper": [
+        "minecraft:copper_block",
+        {
+          "id": "#forge:storage_blocks/copper",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/diamond": [
+        "minecraft:diamond_block",
+        {
+          "id": "#forge:storage_blocks/diamond",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/dried_kelp": [
+        "minecraft:dried_kelp_block"
+      ],
+      "c:storage_blocks/emerald": [
+        "minecraft:emerald_block",
+        {
+          "id": "#forge:storage_blocks/emerald",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/gold": [
+        "minecraft:gold_block",
+        {
+          "id": "#forge:storage_blocks/gold",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/iron": [
+        "minecraft:iron_block",
+        {
+          "id": "#forge:storage_blocks/iron",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/lapis": [
+        "minecraft:lapis_block",
+        {
+          "id": "#forge:storage_blocks/lapis",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/netherite": [
+        "minecraft:netherite_block",
+        {
+          "id": "#forge:storage_blocks/netherite",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/raw_copper": [
+        "minecraft:raw_copper_block",
+        {
+          "id": "#forge:storage_blocks/raw_copper",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/raw_gold": [
+        "minecraft:raw_gold_block",
+        {
+          "id": "#forge:storage_blocks/raw_gold",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/raw_iron": [
+        "minecraft:raw_iron_block",
+        {
+          "id": "#forge:storage_blocks/raw_iron",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/redstone": [
+        "minecraft:redstone_block",
+        {
+          "id": "#forge:storage_blocks/redstone",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/slime": [
+        "minecraft:slime_block"
+      ],
+      "c:storage_blocks/wheat": [
+        "minecraft:hay_block"
+      ],
+      "c:stripped_logs": [
+        "minecraft:stripped_acacia_log",
+        "minecraft:stripped_bamboo_block",
+        "minecraft:stripped_birch_log",
+        "minecraft:stripped_cherry_log",
+        "minecraft:stripped_dark_oak_log",
+        "minecraft:stripped_jungle_log",
+        "minecraft:stripped_mangrove_log",
+        "minecraft:stripped_oak_log",
+        "minecraft:stripped_spruce_log",
+        "minecraft:stripped_crimson_stem",
+        "minecraft:stripped_warped_stem"
+      ],
+      "c:stripped_woods": [
+        "minecraft:stripped_acacia_wood",
+        "minecraft:stripped_birch_wood",
+        "minecraft:stripped_cherry_wood",
+        "minecraft:stripped_dark_oak_wood",
+        "minecraft:stripped_jungle_wood",
+        "minecraft:stripped_mangrove_wood",
+        "minecraft:stripped_oak_wood",
+        "minecraft:stripped_spruce_wood",
+        "minecraft:stripped_crimson_hyphae",
+        "minecraft:stripped_warped_hyphae"
+      ],
+      "c:villager_job_sites": [
+        "minecraft:barrel",
+        "minecraft:blast_furnace",
+        "minecraft:brewing_stand",
+        "minecraft:cartography_table",
+        "minecraft:cauldron",
+        "minecraft:water_cauldron",
+        "minecraft:lava_cauldron",
+        "minecraft:powder_snow_cauldron",
+        "minecraft:composter",
+        "minecraft:fletching_table",
+        "minecraft:grindstone",
+        "minecraft:lectern",
+        "minecraft:loom",
+        "minecraft:smithing_table",
+        "minecraft:smoker",
+        "minecraft:stonecutter"
+      ],
+      "minecraft:coal_ores": [
+        "minecraft:coal_ore",
+        "minecraft:deepslate_coal_ore"
+      ],
+      "minecraft:copper_ores": [
+        "minecraft:copper_ore",
+        "minecraft:deepslate_copper_ore"
+      ],
+      "minecraft:diamond_ores": [
+        "minecraft:diamond_ore",
+        "minecraft:deepslate_diamond_ore"
+      ],
+      "minecraft:emerald_ores": [
+        "minecraft:emerald_ore",
+        "minecraft:deepslate_emerald_ore"
+      ],
+      "minecraft:gold_ores": [
+        "minecraft:gold_ore",
+        "minecraft:nether_gold_ore",
+        "minecraft:deepslate_gold_ore"
+      ],
+      "minecraft:iron_ores": [
+        "minecraft:iron_ore",
+        "minecraft:deepslate_iron_ore"
+      ],
+      "minecraft:lapis_ores": [
+        "minecraft:lapis_ore",
+        "minecraft:deepslate_lapis_ore"
+      ],
+      "minecraft:redstone_ores": [
+        "minecraft:redstone_ore",
+        "minecraft:deepslate_redstone_ore"
+      ],
+      "minecraft:wooden_fences": [
+        "minecraft:oak_fence",
+        "minecraft:acacia_fence",
+        "minecraft:dark_oak_fence",
+        "minecraft:spruce_fence",
+        "minecraft:birch_fence",
+        "minecraft:jungle_fence",
+        "minecraft:crimson_fence",
+        "minecraft:warped_fence",
+        "minecraft:mangrove_fence",
+        "minecraft:bamboo_fence",
+        "minecraft:cherry_fence"
+      ]
+    },
+    "item": {
+      "c:animal_foods": [
+        "#minecraft:armadillo_food",
+        "#minecraft:axolotl_food",
+        "#minecraft:bee_food",
+        "#minecraft:camel_food",
+        "#minecraft:cat_food",
+        "#minecraft:chicken_food",
+        "#minecraft:cow_food",
+        "#minecraft:fox_food",
+        "#minecraft:frog_food",
+        "#minecraft:goat_food",
+        "#minecraft:hoglin_food",
+        "#minecraft:horse_food",
+        "#minecraft:llama_food",
+        "#minecraft:ocelot_food",
+        "#minecraft:panda_food",
+        "#minecraft:parrot_food",
+        "#minecraft:pig_food",
+        "#minecraft:piglin_food",
+        "#minecraft:rabbit_food",
+        "#minecraft:sheep_food",
+        "#minecraft:sniffer_food",
+        "#minecraft:strider_food",
+        "#minecraft:turtle_food",
+        "#minecraft:wolf_food"
+      ],
+      "c:armors": [
+        "#minecraft:head_armor",
+        "#minecraft:chest_armor",
+        "#minecraft:leg_armor",
+        "#minecraft:foot_armor",
+        {
+          "id": "#forge:armors",
+          "required": false
+        }
+      ],
+      "c:barrels": [
+        "#c:barrels/wooden",
+        {
+          "id": "#forge:barrels",
+          "required": false
+        }
+      ],
+      "c:barrels/wooden": [
+        "minecraft:barrel",
+        {
+          "id": "#forge:barrels/wooden",
+          "required": false
+        }
+      ],
+      "c:bones": [
+        "minecraft:bone",
+        {
+          "id": "#forge:bones",
+          "required": false
+        }
+      ],
+      "c:bookshelves": [
+        "minecraft:bookshelf",
+        {
+          "id": "#forge:bookshelves",
+          "required": false
+        }
+      ],
+      "c:bricks": [
+        "#c:bricks/normal",
+        "#c:bricks/nether"
+      ],
+      "c:bricks/nether": [
+        "minecraft:nether_brick",
+        {
+          "id": "#forge:ingots/nether_brick",
+          "required": false
+        }
+      ],
+      "c:bricks/normal": [
+        "minecraft:brick",
+        {
+          "id": "#forge:ingots/brick",
+          "required": false
+        }
+      ],
+      "c:buckets": [
+        "#c:buckets/empty",
+        "#c:buckets/water",
+        "#c:buckets/lava",
+        "#c:buckets/milk",
+        "#c:buckets/powder_snow",
+        "#c:buckets/entity_water"
+      ],
+      "c:buckets/empty": [
+        "minecraft:bucket"
+      ],
+      "c:buckets/entity_water": [
+        "minecraft:axolotl_bucket",
+        "minecraft:cod_bucket",
+        "minecraft:pufferfish_bucket",
+        "minecraft:tadpole_bucket",
+        "minecraft:tropical_fish_bucket",
+        "minecraft:salmon_bucket"
+      ],
+      "c:buckets/lava": [
+        "minecraft:lava_bucket"
+      ],
+      "c:buckets/milk": [
+        "minecraft:milk_bucket"
+      ],
+      "c:buckets/powder_snow": [
+        "minecraft:powder_snow_bucket"
+      ],
+      "c:buckets/water": [
+        "minecraft:water_bucket"
+      ],
+      "c:budding_blocks": [
+        "minecraft:budding_amethyst"
+      ],
+      "c:buds": [
+        "minecraft:small_amethyst_bud",
+        "minecraft:medium_amethyst_bud",
+        "minecraft:large_amethyst_bud"
+      ],
+      "c:chains": [
+        "minecraft:chain"
+      ],
+      "c:chests": [
+        "#c:chests/ender",
+        "#c:chests/trapped",
+        "#c:chests/wooden",
+        {
+          "id": "#forge:chests",
+          "required": false
+        }
+      ],
+      "c:chests/ender": [
+        "minecraft:ender_chest",
+        {
+          "id": "#forge:chests/ender",
+          "required": false
+        }
+      ],
+      "c:chests/trapped": [
+        "minecraft:trapped_chest",
+        {
+          "id": "#forge:chests/trapped",
+          "required": false
+        }
+      ],
+      "c:chests/wooden": [
+        "minecraft:chest",
+        "minecraft:trapped_chest",
+        {
+          "id": "#forge:chests/wooden",
+          "required": false
+        }
+      ],
+      "c:clusters": [
+        "minecraft:amethyst_cluster"
+      ],
+      "c:cobblestones": [
+        "#c:cobblestones/normal",
+        "#c:cobblestones/infested",
+        "#c:cobblestones/mossy",
+        "#c:cobblestones/deepslate",
+        {
+          "id": "#forge:cobblestone",
+          "required": false
+        }
+      ],
+      "c:cobblestones/deepslate": [
+        "minecraft:cobbled_deepslate",
+        {
+          "id": "#forge:cobblestone/deepslate",
+          "required": false
+        }
+      ],
+      "c:cobblestones/infested": [
+        "minecraft:infested_cobblestone",
+        {
+          "id": "#forge:cobblestone/infested",
+          "required": false
+        }
+      ],
+      "c:cobblestones/mossy": [
+        "minecraft:mossy_cobblestone",
+        {
+          "id": "#forge:cobblestone/mossy",
+          "required": false
+        }
+      ],
+      "c:cobblestones/normal": [
+        "minecraft:cobblestone",
+        {
+          "id": "#forge:cobblestone/normal",
+          "required": false
+        }
+      ],
+      "c:concrete_powders": [
+        "minecraft:white_concrete_powder",
+        "minecraft:orange_concrete_powder",
+        "minecraft:magenta_concrete_powder",
+        "minecraft:light_blue_concrete_powder",
+        "minecraft:yellow_concrete_powder",
+        "minecraft:lime_concrete_powder",
+        "minecraft:pink_concrete_powder",
+        "minecraft:gray_concrete_powder",
+        "minecraft:light_gray_concrete_powder",
+        "minecraft:cyan_concrete_powder",
+        "minecraft:purple_concrete_powder",
+        "minecraft:blue_concrete_powder",
+        "minecraft:brown_concrete_powder",
+        "minecraft:green_concrete_powder",
+        "minecraft:red_concrete_powder",
+        "minecraft:black_concrete_powder"
+      ],
+      "c:concretes": [
+        "minecraft:white_concrete",
+        "minecraft:orange_concrete",
+        "minecraft:magenta_concrete",
+        "minecraft:light_blue_concrete",
+        "minecraft:yellow_concrete",
+        "minecraft:lime_concrete",
+        "minecraft:pink_concrete",
+        "minecraft:gray_concrete",
+        "minecraft:light_gray_concrete",
+        "minecraft:cyan_concrete",
+        "minecraft:purple_concrete",
+        "minecraft:blue_concrete",
+        "minecraft:brown_concrete",
+        "minecraft:green_concrete",
+        "minecraft:red_concrete",
+        "minecraft:black_concrete"
+      ],
+      "c:crops": [
+        "#c:crops/beetroot",
+        "#c:crops/cactus",
+        "#c:crops/carrot",
+        "#c:crops/cocoa_bean",
+        "#c:crops/melon",
+        "#c:crops/nether_wart",
+        "#c:crops/potato",
+        "#c:crops/pumpkin",
+        "#c:crops/sugar_cane",
+        "#c:crops/wheat",
+        {
+          "id": "#forge:crops",
+          "required": false
+        }
+      ],
+      "c:crops/beetroot": [
+        "minecraft:beetroot",
+        {
+          "id": "#forge:crops/beetroot",
+          "required": false
+        }
+      ],
+      "c:crops/cactus": [
+        "minecraft:cactus"
+      ],
+      "c:crops/carrot": [
+        "minecraft:carrot",
+        {
+          "id": "#forge:crops/carrot",
+          "required": false
+        }
+      ],
+      "c:crops/cocoa_bean": [
+        "minecraft:cocoa_beans"
+      ],
+      "c:crops/melon": [
+        "minecraft:melon"
+      ],
+      "c:crops/nether_wart": [
+        "minecraft:nether_wart",
+        {
+          "id": "#forge:crops/nether_wart",
+          "required": false
+        }
+      ],
+      "c:crops/potato": [
+        "minecraft:potato",
+        {
+          "id": "#forge:crops/potato",
+          "required": false
+        }
+      ],
+      "c:crops/pumpkin": [
+        "minecraft:pumpkin"
+      ],
+      "c:crops/sugar_cane": [
+        "minecraft:sugar_cane"
+      ],
+      "c:crops/wheat": [
+        "minecraft:wheat",
+        {
+          "id": "#forge:crops/wheat",
+          "required": false
+        }
+      ],
+      "c:drink_containing/bottle": [],
+      "c:drink_containing/bucket": [],
+      "c:drinks": [
+        "#c:drinks/water",
+        "#c:drinks/watery",
+        "#c:drinks/milk",
+        "#c:drinks/honey",
+        "#c:drinks/magic",
+        "#c:drinks/ominous",
+        "#c:drinks/juice"
+      ],
+      "c:drinks/honey": [
+        "minecraft:honey_bottle"
+      ],
+      "c:drinks/juice": [],
+      "c:drinks/magic": [
+        "minecraft:potion",
+        "#c:drinks/ominous"
+      ],
+      "c:drinks/milk": [
+        "minecraft:milk_bucket"
+      ],
+      "c:drinks/ominous": [
+        "minecraft:ominous_bottle"
+      ],
+      "c:drinks/water": [],
+      "c:drinks/watery": [
+        "minecraft:potion",
+        "#c:drinks/water"
+      ],
+      "c:dusts": [
+        "#c:dusts/glowstone",
+        "#c:dusts/redstone",
+        {
+          "id": "#forge:dusts",
+          "required": false
+        }
+      ],
+      "c:dusts/glowstone": [
+        "minecraft:glowstone_dust",
+        {
+          "id": "#forge:dusts/glowstone",
+          "required": false
+        }
+      ],
+      "c:dusts/redstone": [
+        "minecraft:redstone",
+        {
+          "id": "#forge:dusts/redstone",
+          "required": false
+        }
+      ],
+      "c:dyed": [
+        "#c:dyed/white",
+        "#c:dyed/orange",
+        "#c:dyed/magenta",
+        "#c:dyed/light_blue",
+        "#c:dyed/yellow",
+        "#c:dyed/lime",
+        "#c:dyed/pink",
+        "#c:dyed/gray",
+        "#c:dyed/light_gray",
+        "#c:dyed/cyan",
+        "#c:dyed/purple",
+        "#c:dyed/blue",
+        "#c:dyed/brown",
+        "#c:dyed/green",
+        "#c:dyed/red",
+        "#c:dyed/black"
+      ],
+      "c:dyed/black": [
+        "minecraft:black_banner",
+        "minecraft:black_bed",
+        "minecraft:black_candle",
+        "minecraft:black_carpet",
+        "minecraft:black_concrete",
+        "minecraft:black_concrete_powder",
+        "minecraft:black_glazed_terracotta",
+        "minecraft:black_shulker_box",
+        "minecraft:black_stained_glass",
+        "minecraft:black_stained_glass_pane",
+        "minecraft:black_terracotta",
+        "minecraft:black_wool",
+        {
+          "id": "#forge:glass/black",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/black",
+          "required": false
+        }
+      ],
+      "c:dyed/blue": [
+        "minecraft:blue_banner",
+        "minecraft:blue_bed",
+        "minecraft:blue_candle",
+        "minecraft:blue_carpet",
+        "minecraft:blue_concrete",
+        "minecraft:blue_concrete_powder",
+        "minecraft:blue_glazed_terracotta",
+        "minecraft:blue_shulker_box",
+        "minecraft:blue_stained_glass",
+        "minecraft:blue_stained_glass_pane",
+        "minecraft:blue_terracotta",
+        "minecraft:blue_wool",
+        {
+          "id": "#forge:glass/blue",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/blue",
+          "required": false
+        }
+      ],
+      "c:dyed/brown": [
+        "minecraft:brown_banner",
+        "minecraft:brown_bed",
+        "minecraft:brown_candle",
+        "minecraft:brown_carpet",
+        "minecraft:brown_concrete",
+        "minecraft:brown_concrete_powder",
+        "minecraft:brown_glazed_terracotta",
+        "minecraft:brown_shulker_box",
+        "minecraft:brown_stained_glass",
+        "minecraft:brown_stained_glass_pane",
+        "minecraft:brown_terracotta",
+        "minecraft:brown_wool",
+        {
+          "id": "#forge:glass/brown",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/brown",
+          "required": false
+        }
+      ],
+      "c:dyed/cyan": [
+        "minecraft:cyan_banner",
+        "minecraft:cyan_bed",
+        "minecraft:cyan_candle",
+        "minecraft:cyan_carpet",
+        "minecraft:cyan_concrete",
+        "minecraft:cyan_concrete_powder",
+        "minecraft:cyan_glazed_terracotta",
+        "minecraft:cyan_shulker_box",
+        "minecraft:cyan_stained_glass",
+        "minecraft:cyan_stained_glass_pane",
+        "minecraft:cyan_terracotta",
+        "minecraft:cyan_wool",
+        {
+          "id": "#forge:glass/cyan",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/cyan",
+          "required": false
+        }
+      ],
+      "c:dyed/gray": [
+        "minecraft:gray_banner",
+        "minecraft:gray_bed",
+        "minecraft:gray_candle",
+        "minecraft:gray_carpet",
+        "minecraft:gray_concrete",
+        "minecraft:gray_concrete_powder",
+        "minecraft:gray_glazed_terracotta",
+        "minecraft:gray_shulker_box",
+        "minecraft:gray_stained_glass",
+        "minecraft:gray_stained_glass_pane",
+        "minecraft:gray_terracotta",
+        "minecraft:gray_wool",
+        {
+          "id": "#forge:glass/gray",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/gray",
+          "required": false
+        }
+      ],
+      "c:dyed/green": [
+        "minecraft:green_banner",
+        "minecraft:green_bed",
+        "minecraft:green_candle",
+        "minecraft:green_carpet",
+        "minecraft:green_concrete",
+        "minecraft:green_concrete_powder",
+        "minecraft:green_glazed_terracotta",
+        "minecraft:green_shulker_box",
+        "minecraft:green_stained_glass",
+        "minecraft:green_stained_glass_pane",
+        "minecraft:green_terracotta",
+        "minecraft:green_wool",
+        {
+          "id": "#forge:glass/green",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/green",
+          "required": false
+        }
+      ],
+      "c:dyed/light_blue": [
+        "minecraft:light_blue_banner",
+        "minecraft:light_blue_bed",
+        "minecraft:light_blue_candle",
+        "minecraft:light_blue_carpet",
+        "minecraft:light_blue_concrete",
+        "minecraft:light_blue_concrete_powder",
+        "minecraft:light_blue_glazed_terracotta",
+        "minecraft:light_blue_shulker_box",
+        "minecraft:light_blue_stained_glass",
+        "minecraft:light_blue_stained_glass_pane",
+        "minecraft:light_blue_terracotta",
+        "minecraft:light_blue_wool",
+        {
+          "id": "#forge:glass/light_blue",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/light_blue",
+          "required": false
+        }
+      ],
+      "c:dyed/light_gray": [
+        "minecraft:light_gray_banner",
+        "minecraft:light_gray_bed",
+        "minecraft:light_gray_candle",
+        "minecraft:light_gray_carpet",
+        "minecraft:light_gray_concrete",
+        "minecraft:light_gray_concrete_powder",
+        "minecraft:light_gray_glazed_terracotta",
+        "minecraft:light_gray_shulker_box",
+        "minecraft:light_gray_stained_glass",
+        "minecraft:light_gray_stained_glass_pane",
+        "minecraft:light_gray_terracotta",
+        "minecraft:light_gray_wool",
+        {
+          "id": "#forge:glass/light_gray",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/light_gray",
+          "required": false
+        }
+      ],
+      "c:dyed/lime": [
+        "minecraft:lime_banner",
+        "minecraft:lime_bed",
+        "minecraft:lime_candle",
+        "minecraft:lime_carpet",
+        "minecraft:lime_concrete",
+        "minecraft:lime_concrete_powder",
+        "minecraft:lime_glazed_terracotta",
+        "minecraft:lime_shulker_box",
+        "minecraft:lime_stained_glass",
+        "minecraft:lime_stained_glass_pane",
+        "minecraft:lime_terracotta",
+        "minecraft:lime_wool",
+        {
+          "id": "#forge:glass/lime",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/lime",
+          "required": false
+        }
+      ],
+      "c:dyed/magenta": [
+        "minecraft:magenta_banner",
+        "minecraft:magenta_bed",
+        "minecraft:magenta_candle",
+        "minecraft:magenta_carpet",
+        "minecraft:magenta_concrete",
+        "minecraft:magenta_concrete_powder",
+        "minecraft:magenta_glazed_terracotta",
+        "minecraft:magenta_shulker_box",
+        "minecraft:magenta_stained_glass",
+        "minecraft:magenta_stained_glass_pane",
+        "minecraft:magenta_terracotta",
+        "minecraft:magenta_wool",
+        {
+          "id": "#forge:glass/magenta",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/magenta",
+          "required": false
+        },
+        {
+          "id": "#forge:glass/magenta",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/magenta",
+          "required": false
+        }
+      ],
+      "c:dyed/orange": [
+        "minecraft:orange_banner",
+        "minecraft:orange_bed",
+        "minecraft:orange_candle",
+        "minecraft:orange_carpet",
+        "minecraft:orange_concrete",
+        "minecraft:orange_concrete_powder",
+        "minecraft:orange_glazed_terracotta",
+        "minecraft:orange_shulker_box",
+        "minecraft:orange_stained_glass",
+        "minecraft:orange_stained_glass_pane",
+        "minecraft:orange_terracotta",
+        "minecraft:orange_wool",
+        {
+          "id": "#forge:glass/orange",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/orange",
+          "required": false
+        }
+      ],
+      "c:dyed/pink": [
+        "minecraft:pink_banner",
+        "minecraft:pink_bed",
+        "minecraft:pink_candle",
+        "minecraft:pink_carpet",
+        "minecraft:pink_concrete",
+        "minecraft:pink_concrete_powder",
+        "minecraft:pink_glazed_terracotta",
+        "minecraft:pink_shulker_box",
+        "minecraft:pink_stained_glass",
+        "minecraft:pink_stained_glass_pane",
+        "minecraft:pink_terracotta",
+        "minecraft:pink_wool",
+        {
+          "id": "#forge:glass/pink",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/pink",
+          "required": false
+        }
+      ],
+      "c:dyed/purple": [
+        "minecraft:purple_banner",
+        "minecraft:purple_bed",
+        "minecraft:purple_candle",
+        "minecraft:purple_carpet",
+        "minecraft:purple_concrete",
+        "minecraft:purple_concrete_powder",
+        "minecraft:purple_glazed_terracotta",
+        "minecraft:purple_shulker_box",
+        "minecraft:purple_stained_glass",
+        "minecraft:purple_stained_glass_pane",
+        "minecraft:purple_terracotta",
+        "minecraft:purple_wool",
+        {
+          "id": "#forge:glass/purple",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/purple",
+          "required": false
+        }
+      ],
+      "c:dyed/red": [
+        "minecraft:red_banner",
+        "minecraft:red_bed",
+        "minecraft:red_candle",
+        "minecraft:red_carpet",
+        "minecraft:red_concrete",
+        "minecraft:red_concrete_powder",
+        "minecraft:red_glazed_terracotta",
+        "minecraft:red_shulker_box",
+        "minecraft:red_stained_glass",
+        "minecraft:red_stained_glass_pane",
+        "minecraft:red_terracotta",
+        "minecraft:red_wool",
+        {
+          "id": "#forge:glass/red",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/red",
+          "required": false
+        }
+      ],
+      "c:dyed/white": [
+        "minecraft:white_banner",
+        "minecraft:white_bed",
+        "minecraft:white_candle",
+        "minecraft:white_carpet",
+        "minecraft:white_concrete",
+        "minecraft:white_concrete_powder",
+        "minecraft:white_glazed_terracotta",
+        "minecraft:white_shulker_box",
+        "minecraft:white_stained_glass",
+        "minecraft:white_stained_glass_pane",
+        "minecraft:white_terracotta",
+        "minecraft:white_wool",
+        {
+          "id": "#forge:glass/white",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/white",
+          "required": false
+        }
+      ],
+      "c:dyed/yellow": [
+        "minecraft:yellow_banner",
+        "minecraft:yellow_bed",
+        "minecraft:yellow_candle",
+        "minecraft:yellow_carpet",
+        "minecraft:yellow_concrete",
+        "minecraft:yellow_concrete_powder",
+        "minecraft:yellow_glazed_terracotta",
+        "minecraft:yellow_shulker_box",
+        "minecraft:yellow_stained_glass",
+        "minecraft:yellow_stained_glass_pane",
+        "minecraft:yellow_terracotta",
+        "minecraft:yellow_wool",
+        {
+          "id": "#forge:glass/yellow",
+          "required": false
+        },
+        {
+          "id": "#forge:stained_glass/yellow",
+          "required": false
+        }
+      ],
+      "c:dyes": [
+        "#c:dyes/white",
+        "#c:dyes/orange",
+        "#c:dyes/magenta",
+        "#c:dyes/light_blue",
+        "#c:dyes/yellow",
+        "#c:dyes/lime",
+        "#c:dyes/pink",
+        "#c:dyes/gray",
+        "#c:dyes/light_gray",
+        "#c:dyes/cyan",
+        "#c:dyes/purple",
+        "#c:dyes/blue",
+        "#c:dyes/brown",
+        "#c:dyes/green",
+        "#c:dyes/red",
+        "#c:dyes/black"
+      ],
+      "c:dyes/black": [
+        "minecraft:black_dye",
+        {
+          "id": "#forge:dyes/black",
+          "required": false
+        }
+      ],
+      "c:dyes/blue": [
+        "minecraft:blue_dye",
+        {
+          "id": "#forge:dyes/blue",
+          "required": false
+        }
+      ],
+      "c:dyes/brown": [
+        "minecraft:brown_dye",
+        {
+          "id": "#forge:dyes/brown",
+          "required": false
+        }
+      ],
+      "c:dyes/cyan": [
+        "minecraft:cyan_dye",
+        {
+          "id": "#forge:dyes/cyan",
+          "required": false
+        }
+      ],
+      "c:dyes/gray": [
+        "minecraft:gray_dye",
+        {
+          "id": "#forge:dyes/gray",
+          "required": false
+        }
+      ],
+      "c:dyes/green": [
+        "minecraft:green_dye",
+        {
+          "id": "#forge:dyes/green",
+          "required": false
+        }
+      ],
+      "c:dyes/light_blue": [
+        "minecraft:light_blue_dye",
+        {
+          "id": "#forge:dyes/light_blue",
+          "required": false
+        }
+      ],
+      "c:dyes/light_gray": [
+        "minecraft:light_gray_dye",
+        {
+          "id": "#forge:dyes/light_gray",
+          "required": false
+        }
+      ],
+      "c:dyes/lime": [
+        "minecraft:lime_dye",
+        {
+          "id": "#forge:dyes/lime",
+          "required": false
+        }
+      ],
+      "c:dyes/magenta": [
+        "minecraft:magenta_dye",
+        {
+          "id": "#forge:dyes/magenta",
+          "required": false
+        }
+      ],
+      "c:dyes/orange": [
+        "minecraft:orange_dye",
+        {
+          "id": "#forge:dyes/orange",
+          "required": false
+        }
+      ],
+      "c:dyes/pink": [
+        "minecraft:pink_dye",
+        {
+          "id": "#forge:dyes/pink",
+          "required": false
+        }
+      ],
+      "c:dyes/purple": [
+        "minecraft:purple_dye",
+        {
+          "id": "#forge:dyes/purple",
+          "required": false
+        }
+      ],
+      "c:dyes/red": [
+        "minecraft:red_dye",
+        {
+          "id": "#forge:dyes/red",
+          "required": false
+        }
+      ],
+      "c:dyes/white": [
+        "minecraft:white_dye",
+        {
+          "id": "#forge:dyes/white",
+          "required": false
+        }
+      ],
+      "c:dyes/yellow": [
+        "minecraft:yellow_dye",
+        {
+          "id": "#forge:dyes/yellow",
+          "required": false
+        }
+      ],
+      "c:eggs": [
+        "minecraft:egg"
+      ],
+      "c:enchantables": [
+        "#minecraft:enchantable/armor",
+        "#minecraft:enchantable/equippable",
+        "#minecraft:enchantable/weapon",
+        "#minecraft:enchantable/sword",
+        "#minecraft:enchantable/mining",
+        "#minecraft:enchantable/mining_loot",
+        "#minecraft:enchantable/fishing",
+        "#minecraft:enchantable/trident",
+        "#minecraft:enchantable/bow",
+        "#minecraft:enchantable/crossbow",
+        "#minecraft:enchantable/mace",
+        "#minecraft:enchantable/fire_aspect",
+        "#minecraft:enchantable/durability",
+        "#minecraft:enchantable/vanishing"
+      ],
+      "c:end_stones": [
+        "minecraft:end_stone",
+        {
+          "id": "#forge:end_stones",
+          "required": false
+        }
+      ],
+      "c:ender_pearls": [
+        "minecraft:ender_pearl",
+        {
+          "id": "#forge:ender_pearls",
+          "required": false
+        }
+      ],
+      "c:feathers": [
+        "minecraft:feather",
+        {
+          "id": "#forge:feathers",
+          "required": false
+        }
+      ],
+      "c:fence_gates": [
+        "#c:fence_gates/wooden",
+        {
+          "id": "#forge:fence_gates",
+          "required": false
+        }
+      ],
+      "c:fence_gates/wooden": [
+        "minecraft:oak_fence_gate",
+        "minecraft:spruce_fence_gate",
+        "minecraft:birch_fence_gate",
+        "minecraft:jungle_fence_gate",
+        "minecraft:acacia_fence_gate",
+        "minecraft:dark_oak_fence_gate",
+        "minecraft:crimson_fence_gate",
+        "minecraft:warped_fence_gate",
+        "minecraft:mangrove_fence_gate",
+        "minecraft:bamboo_fence_gate",
+        "minecraft:cherry_fence_gate",
+        {
+          "id": "#forge:fence_gates/wooden",
+          "required": false
+        }
+      ],
+      "c:fences": [
+        "#c:fences/nether_brick",
+        "#c:fences/wooden",
+        {
+          "id": "#forge:fences",
+          "required": false
+        }
+      ],
+      "c:fences/nether_brick": [
+        "minecraft:nether_brick_fence",
+        {
+          "id": "#forge:fences/nether_brick",
+          "required": false
+        }
+      ],
+      "c:fences/wooden": [
+        "#minecraft:wooden_fences",
+        {
+          "id": "#forge:fences/wooden",
+          "required": false
+        }
+      ],
+      "c:fertilizers": [
+        "minecraft:bone_meal"
+      ],
+      "c:foods": [
+        "minecraft:baked_potato",
+        "minecraft:pumpkin_pie",
+        "minecraft:honey_bottle",
+        "minecraft:ominous_bottle",
+        "minecraft:dried_kelp",
+        "#c:foods/fruit",
+        "#c:foods/vegetable",
+        "#c:foods/berry",
+        "#c:foods/bread",
+        "#c:foods/cookie",
+        "#c:foods/dough",
+        "#c:foods/raw_meat",
+        "#c:foods/raw_fish",
+        "#c:foods/cooked_meat",
+        "#c:foods/cooked_fish",
+        "#c:foods/soup",
+        "#c:foods/candy",
+        "#c:foods/pie",
+        "#c:foods/golden",
+        "#c:foods/edible_when_placed",
+        "#c:foods/food_poisoning"
+      ],
+      "c:foods/berry": [
+        "minecraft:sweet_berries",
+        "minecraft:glow_berries",
+        {
+          "id": "#c:foods/berries",
+          "required": false
+        }
+      ],
+      "c:foods/bread": [
+        "minecraft:bread",
+        {
+          "id": "#c:foods/breads",
+          "required": false
+        }
+      ],
+      "c:foods/candy": [
+        {
+          "id": "#c:foods/candies",
+          "required": false
+        }
+      ],
+      "c:foods/cooked_fish": [
+        "minecraft:cooked_cod",
+        "minecraft:cooked_salmon",
+        {
+          "id": "#c:foods/cooked_fishes",
+          "required": false
+        }
+      ],
+      "c:foods/cooked_meat": [
+        "minecraft:cooked_beef",
+        "minecraft:cooked_porkchop",
+        "minecraft:cooked_chicken",
+        "minecraft:cooked_rabbit",
+        "minecraft:cooked_mutton",
+        {
+          "id": "#c:foods/cooked_meats",
+          "required": false
+        }
+      ],
+      "c:foods/cookie": [
+        "minecraft:cookie",
+        {
+          "id": "#c:foods/cookies",
+          "required": false
+        }
+      ],
+      "c:foods/dough": [
+        {
+          "id": "#c:foods/doughs",
+          "required": false
+        }
+      ],
+      "c:foods/edible_when_placed": [
+        "minecraft:cake"
+      ],
+      "c:foods/food_poisoning": [
+        "minecraft:poisonous_potato",
+        "minecraft:pufferfish",
+        "minecraft:spider_eye",
+        "minecraft:chicken",
+        "minecraft:rotten_flesh"
+      ],
+      "c:foods/fruit": [
+        "minecraft:apple",
+        "minecraft:golden_apple",
+        "minecraft:enchanted_golden_apple",
+        "minecraft:chorus_fruit",
+        "minecraft:melon_slice",
+        {
+          "id": "#c:foods/fruits",
+          "required": false
+        }
+      ],
+      "c:foods/golden": [
+        "minecraft:golden_apple",
+        "minecraft:enchanted_golden_apple",
+        "minecraft:golden_carrot"
+      ],
+      "c:foods/pie": [
+        "minecraft:pumpkin_pie"
+      ],
+      "c:foods/raw_fish": [
+        "minecraft:cod",
+        "minecraft:salmon",
+        "minecraft:tropical_fish",
+        "minecraft:pufferfish",
+        {
+          "id": "#c:foods/raw_fishes",
+          "required": false
+        }
+      ],
+      "c:foods/raw_meat": [
+        "minecraft:beef",
+        "minecraft:porkchop",
+        "minecraft:chicken",
+        "minecraft:rabbit",
+        "minecraft:mutton",
+        {
+          "id": "#c:foods/raw_meats",
+          "required": false
+        }
+      ],
+      "c:foods/soup": [
+        "minecraft:beetroot_soup",
+        "minecraft:mushroom_stew",
+        "minecraft:rabbit_stew",
+        "minecraft:suspicious_stew",
+        {
+          "id": "#c:foods/soups",
+          "required": false
+        }
+      ],
+      "c:foods/vegetable": [
+        "minecraft:carrot",
+        "minecraft:golden_carrot",
+        "minecraft:potato",
+        "minecraft:beetroot",
+        {
+          "id": "#c:foods/vegetables",
+          "required": false
+        }
+      ],
+      "c:gems": [
+        "#c:gems/amethyst",
+        "#c:gems/diamond",
+        "#c:gems/emerald",
+        "#c:gems/lapis",
+        "#c:gems/prismarine",
+        "#c:gems/quartz",
+        {
+          "id": "#forge:gems",
+          "required": false
+        }
+      ],
+      "c:gems/amethyst": [
+        "minecraft:amethyst_shard",
+        {
+          "id": "#forge:gems/amethyst",
+          "required": false
+        }
+      ],
+      "c:gems/diamond": [
+        "minecraft:diamond",
+        {
+          "id": "#forge:gems/diamond",
+          "required": false
+        }
+      ],
+      "c:gems/emerald": [
+        "minecraft:emerald",
+        {
+          "id": "#forge:gems/emerald",
+          "required": false
+        }
+      ],
+      "c:gems/lapis": [
+        "minecraft:lapis_lazuli",
+        {
+          "id": "#forge:gems/lapis",
+          "required": false
+        }
+      ],
+      "c:gems/prismarine": [
+        "minecraft:prismarine_crystals",
+        {
+          "id": "#forge:gems/prismarine",
+          "required": false
+        }
+      ],
+      "c:gems/quartz": [
+        "minecraft:quartz",
+        {
+          "id": "#forge:gems/quartz",
+          "required": false
+        }
+      ],
+      "c:glass_blocks": [
+        "#c:glass_blocks/colorless",
+        "#c:glass_blocks/cheap",
+        "#c:glass_blocks/tinted",
+        {
+          "id": "#forge:glass",
+          "required": false
+        }
+      ],
+      "c:glass_blocks/cheap": [
+        "minecraft:glass",
+        "minecraft:white_stained_glass",
+        "minecraft:orange_stained_glass",
+        "minecraft:magenta_stained_glass",
+        "minecraft:light_blue_stained_glass",
+        "minecraft:yellow_stained_glass",
+        "minecraft:lime_stained_glass",
+        "minecraft:pink_stained_glass",
+        "minecraft:gray_stained_glass",
+        "minecraft:light_gray_stained_glass",
+        "minecraft:cyan_stained_glass",
+        "minecraft:purple_stained_glass",
+        "minecraft:blue_stained_glass",
+        "minecraft:brown_stained_glass",
+        "minecraft:green_stained_glass",
+        "minecraft:red_stained_glass",
+        "minecraft:black_stained_glass",
+        {
+          "id": "#forge:glass_silica",
+          "required": false
+        }
+      ],
+      "c:glass_blocks/colorless": [
+        "minecraft:glass",
+        {
+          "id": "#forge:glass_colorless",
+          "required": false
+        }
+      ],
+      "c:glass_blocks/tinted": [
+        "minecraft:tinted_glass",
+        {
+          "id": "#forge:glass_tinted",
+          "required": false
+        }
+      ],
+      "c:glass_panes": [
+        "#c:glass_panes/colorless",
+        "minecraft:white_stained_glass_pane",
+        "minecraft:orange_stained_glass_pane",
+        "minecraft:magenta_stained_glass_pane",
+        "minecraft:light_blue_stained_glass_pane",
+        "minecraft:yellow_stained_glass_pane",
+        "minecraft:lime_stained_glass_pane",
+        "minecraft:pink_stained_glass_pane",
+        "minecraft:gray_stained_glass_pane",
+        "minecraft:light_gray_stained_glass_pane",
+        "minecraft:cyan_stained_glass_pane",
+        "minecraft:purple_stained_glass_pane",
+        "minecraft:blue_stained_glass_pane",
+        "minecraft:brown_stained_glass_pane",
+        "minecraft:green_stained_glass_pane",
+        "minecraft:red_stained_glass_pane",
+        "minecraft:black_stained_glass_pane"
+      ],
+      "c:glass_panes/colorless": [
+        "minecraft:glass_pane",
+        {
+          "id": "#forge:glass_panes_colorless",
+          "required": false
+        }
+      ],
+      "c:glazed_terracottas": [
+        "minecraft:white_glazed_terracotta",
+        "minecraft:orange_glazed_terracotta",
+        "minecraft:magenta_glazed_terracotta",
+        "minecraft:light_blue_glazed_terracotta",
+        "minecraft:yellow_glazed_terracotta",
+        "minecraft:lime_glazed_terracotta",
+        "minecraft:pink_glazed_terracotta",
+        "minecraft:gray_glazed_terracotta",
+        "minecraft:light_gray_glazed_terracotta",
+        "minecraft:cyan_glazed_terracotta",
+        "minecraft:purple_glazed_terracotta",
+        "minecraft:blue_glazed_terracotta",
+        "minecraft:brown_glazed_terracotta",
+        "minecraft:green_glazed_terracotta",
+        "minecraft:red_glazed_terracotta",
+        "minecraft:black_glazed_terracotta"
+      ],
+      "c:gravels": [
+        "minecraft:gravel",
+        {
+          "id": "#forge:gravel",
+          "required": false
+        }
+      ],
+      "c:gunpowders": [
+        "minecraft:gunpowder",
+        {
+          "id": "#forge:gunpowder",
+          "required": false
+        }
+      ],
+      "c:hidden_from_recipe_viewers": [],
+      "c:ingots": [
+        "#c:ingots/copper",
+        "#c:ingots/gold",
+        "#c:ingots/iron",
+        "#c:ingots/netherite",
+        {
+          "id": "#forge:ingots",
+          "required": false
+        }
+      ],
+      "c:ingots/copper": [
+        "minecraft:copper_ingot",
+        {
+          "id": "#forge:ingots/copper",
+          "required": false
+        }
+      ],
+      "c:ingots/gold": [
+        "minecraft:gold_ingot",
+        {
+          "id": "#forge:ingots/gold",
+          "required": false
+        }
+      ],
+      "c:ingots/iron": [
+        "minecraft:iron_ingot",
+        {
+          "id": "#forge:ingots/iron",
+          "required": false
+        }
+      ],
+      "c:ingots/netherite": [
+        "minecraft:netherite_ingot",
+        {
+          "id": "#forge:ingots/netherite",
+          "required": false
+        }
+      ],
+      "c:leathers": [
+        "minecraft:leather",
+        {
+          "id": "#forge:leather",
+          "required": false
+        }
+      ],
+      "c:loom_patterns": [
+        "minecraft:flower_banner_pattern",
+        "minecraft:creeper_banner_pattern",
+        "minecraft:skull_banner_pattern",
+        "minecraft:mojang_banner_pattern",
+        "minecraft:globe_banner_pattern",
+        "minecraft:piglin_banner_pattern",
+        "minecraft:flow_banner_pattern",
+        "minecraft:guster_banner_pattern"
+      ],
+      "c:mushrooms": [
+        "minecraft:brown_mushroom",
+        "minecraft:red_mushroom",
+        {
+          "id": "#forge:mushrooms",
+          "required": false
+        }
+      ],
+      "c:music_discs": [
+        "minecraft:music_disc_13",
+        "minecraft:music_disc_cat",
+        "minecraft:music_disc_blocks",
+        "minecraft:music_disc_chirp",
+        "minecraft:music_disc_far",
+        "minecraft:music_disc_mall",
+        "minecraft:music_disc_mellohi",
+        "minecraft:music_disc_stal",
+        "minecraft:music_disc_strad",
+        "minecraft:music_disc_ward",
+        "minecraft:music_disc_11",
+        "minecraft:music_disc_wait",
+        "minecraft:music_disc_otherside",
+        "minecraft:music_disc_5",
+        "minecraft:music_disc_pigstep",
+        "minecraft:music_disc_relic",
+        "minecraft:music_disc_creator",
+        "minecraft:music_disc_creator_music_box",
+        "minecraft:music_disc_precipice"
+      ],
+      "c:nether_stars": [
+        "minecraft:nether_star",
+        {
+          "id": "#forge:nether_stars",
+          "required": false
+        }
+      ],
+      "c:netherracks": [
+        "minecraft:netherrack",
+        {
+          "id": "#forge:netherrack",
+          "required": false
+        }
+      ],
+      "c:nuggets": [
+        "#c:nuggets/gold",
+        "#c:nuggets/iron",
+        {
+          "id": "#forge:nuggets",
+          "required": false
+        }
+      ],
+      "c:nuggets/gold": [
+        "minecraft:gold_nugget",
+        {
+          "id": "#forge:nuggets/gold",
+          "required": false
+        }
+      ],
+      "c:nuggets/iron": [
+        "minecraft:iron_nugget",
+        {
+          "id": "#forge:nuggets/iron",
+          "required": false
+        }
+      ],
+      "c:obsidians": [
+        "#c:obsidians/normal",
+        "#c:obsidians/crying",
+        {
+          "id": "#forge:obsidian",
+          "required": false
+        }
+      ],
+      "c:obsidians/crying": [
+        "minecraft:crying_obsidian"
+      ],
+      "c:obsidians/normal": [
+        "minecraft:obsidian"
+      ],
+      "c:ore_bearing_ground/deepslate": [
+        "minecraft:deepslate",
+        {
+          "id": "#forge:ore_bearing_ground/deepslate",
+          "required": false
+        }
+      ],
+      "c:ore_bearing_ground/netherrack": [
+        "minecraft:netherrack",
+        {
+          "id": "#forge:ore_bearing_ground/netherrack",
+          "required": false
+        }
+      ],
+      "c:ore_bearing_ground/stone": [
+        "minecraft:stone",
+        {
+          "id": "#forge:ore_bearing_ground/stone",
+          "required": false
+        }
+      ],
+      "c:ore_rates/dense": [
+        "minecraft:copper_ore",
+        "minecraft:deepslate_copper_ore",
+        "minecraft:deepslate_lapis_ore",
+        "minecraft:deepslate_redstone_ore",
+        "minecraft:lapis_ore",
+        "minecraft:redstone_ore",
+        {
+          "id": "#forge:ore_rates/dense",
+          "required": false
+        }
+      ],
+      "c:ore_rates/singular": [
+        "minecraft:ancient_debris",
+        "minecraft:coal_ore",
+        "minecraft:deepslate_coal_ore",
+        "minecraft:deepslate_diamond_ore",
+        "minecraft:deepslate_emerald_ore",
+        "minecraft:deepslate_gold_ore",
+        "minecraft:deepslate_iron_ore",
+        "minecraft:diamond_ore",
+        "minecraft:emerald_ore",
+        "minecraft:gold_ore",
+        "minecraft:iron_ore",
+        "minecraft:nether_quartz_ore",
+        {
+          "id": "#forge:ore_rates/singular",
+          "required": false
+        }
+      ],
+      "c:ore_rates/sparse": [
+        "minecraft:nether_gold_ore",
+        {
+          "id": "#forge:ore_rates/sparse",
+          "required": false
+        }
+      ],
+      "c:ores": [
+        "#c:ores/coal",
+        "#c:ores/copper",
+        "#c:ores/diamond",
+        "#c:ores/emerald",
+        "#c:ores/gold",
+        "#c:ores/iron",
+        "#c:ores/lapis",
+        "#c:ores/netherite_scrap",
+        "#c:ores/redstone",
+        "#c:ores/quartz",
+        {
+          "id": "#forge:ores",
+          "required": false
+        }
+      ],
+      "c:ores/coal": [
+        "#minecraft:coal_ores",
+        {
+          "id": "#forge:ores/coal",
+          "required": false
+        }
+      ],
+      "c:ores/copper": [
+        "#minecraft:copper_ores",
+        {
+          "id": "#forge:ores/copper",
+          "required": false
+        }
+      ],
+      "c:ores/diamond": [
+        "#minecraft:diamond_ores",
+        {
+          "id": "#forge:ores/diamond",
+          "required": false
+        }
+      ],
+      "c:ores/emerald": [
+        "#minecraft:emerald_ores",
+        {
+          "id": "#forge:ores/emerald",
+          "required": false
+        }
+      ],
+      "c:ores/gold": [
+        "#minecraft:gold_ores",
+        {
+          "id": "#forge:ores/gold",
+          "required": false
+        }
+      ],
+      "c:ores/iron": [
+        "#minecraft:iron_ores",
+        {
+          "id": "#forge:ores/iron",
+          "required": false
+        }
+      ],
+      "c:ores/lapis": [
+        "#minecraft:lapis_ores",
+        {
+          "id": "#forge:ores/lapis",
+          "required": false
+        }
+      ],
+      "c:ores/netherite_scrap": [
+        "minecraft:ancient_debris",
+        {
+          "id": "#forge:ores/netherite_scrap",
+          "required": false
+        }
+      ],
+      "c:ores/quartz": [
+        "minecraft:nether_quartz_ore",
+        {
+          "id": "#forge:ores/quartz",
+          "required": false
+        }
+      ],
+      "c:ores/redstone": [
+        "#minecraft:redstone_ores",
+        {
+          "id": "#forge:ores/redstone",
+          "required": false
+        }
+      ],
+      "c:ores_in_ground/deepslate": [
+        "minecraft:deepslate_coal_ore",
+        "minecraft:deepslate_copper_ore",
+        "minecraft:deepslate_diamond_ore",
+        "minecraft:deepslate_emerald_ore",
+        "minecraft:deepslate_gold_ore",
+        "minecraft:deepslate_iron_ore",
+        "minecraft:deepslate_lapis_ore",
+        "minecraft:deepslate_redstone_ore",
+        {
+          "id": "#forge:ores_in_ground/deepslate",
+          "required": false
+        }
+      ],
+      "c:ores_in_ground/netherrack": [
+        "minecraft:nether_gold_ore",
+        "minecraft:nether_quartz_ore",
+        {
+          "id": "#forge:ores_in_ground/netherrack",
+          "required": false
+        }
+      ],
+      "c:ores_in_ground/stone": [
+        "minecraft:coal_ore",
+        "minecraft:copper_ore",
+        "minecraft:diamond_ore",
+        "minecraft:emerald_ore",
+        "minecraft:gold_ore",
+        "minecraft:iron_ore",
+        "minecraft:lapis_ore",
+        "minecraft:redstone_ore",
+        {
+          "id": "#forge:ores_in_ground/stone",
+          "required": false
+        }
+      ],
+      "c:player_workstations/crafting_tables": [
+        "minecraft:crafting_table"
+      ],
+      "c:player_workstations/furnaces": [
+        "minecraft:furnace"
+      ],
+      "c:potions": [
+        "#c:potions/bottle"
+      ],
+      "c:potions/bottle": [
+        "minecraft:potion",
+        "minecraft:splash_potion",
+        "minecraft:lingering_potion"
+      ],
+      "c:pumpkins": [
+        "#c:pumpkins/normal",
+        "#c:pumpkins/carved",
+        "#c:pumpkins/jack_o_lanterns"
+      ],
+      "c:pumpkins/carved": [
+        "minecraft:carved_pumpkin"
+      ],
+      "c:pumpkins/jack_o_lanterns": [
+        "minecraft:jack_o_lantern"
+      ],
+      "c:pumpkins/normal": [
+        "minecraft:pumpkin"
+      ],
+      "c:raw_materials": [
+        "#c:raw_materials/copper",
+        "#c:raw_materials/gold",
+        "#c:raw_materials/iron",
+        {
+          "id": "#forge:raw_materials",
+          "required": false
+        }
+      ],
+      "c:raw_materials/copper": [
+        "minecraft:raw_copper",
+        {
+          "id": "#forge:raw_materials/copper",
+          "required": false
+        }
+      ],
+      "c:raw_materials/gold": [
+        "minecraft:raw_gold",
+        {
+          "id": "#forge:raw_materials/gold",
+          "required": false
+        }
+      ],
+      "c:raw_materials/iron": [
+        "minecraft:raw_iron",
+        {
+          "id": "#forge:raw_materials/iron",
+          "required": false
+        }
+      ],
+      "c:rods": [
+        "#c:rods/wooden",
+        "#c:rods/blaze",
+        "#c:rods/breeze",
+        {
+          "id": "#forge:rods",
+          "required": false
+        }
+      ],
+      "c:rods/blaze": [
+        "minecraft:blaze_rod",
+        {
+          "id": "#forge:rods/blaze",
+          "required": false
+        }
+      ],
+      "c:rods/breeze": [
+        "minecraft:breeze_rod"
+      ],
+      "c:rods/wooden": [
+        "minecraft:stick",
+        {
+          "id": "#forge:rods/wooden",
+          "required": false
+        }
+      ],
+      "c:ropes": [],
+      "c:sands": [
+        "#c:sands/colorless",
+        "#c:sands/red",
+        {
+          "id": "#forge:sand",
+          "required": false
+        }
+      ],
+      "c:sands/colorless": [
+        "minecraft:sand",
+        {
+          "id": "#forge:sand/colorless",
+          "required": false
+        }
+      ],
+      "c:sands/red": [
+        "minecraft:red_sand",
+        {
+          "id": "#forge:sand/red",
+          "required": false
+        }
+      ],
+      "c:sandstone/blocks": [
+        "#c:sandstone/red_blocks",
+        "#c:sandstone/uncolored_blocks",
+        {
+          "id": "#forge:sandstone",
+          "required": false
+        }
+      ],
+      "c:sandstone/red_blocks": [
+        "minecraft:red_sandstone",
+        "minecraft:cut_red_sandstone",
+        "minecraft:chiseled_red_sandstone",
+        "minecraft:smooth_red_sandstone"
+      ],
+      "c:sandstone/red_slabs": [
+        "minecraft:red_sandstone_slab",
+        "minecraft:cut_red_sandstone_slab",
+        "minecraft:smooth_red_sandstone_slab"
+      ],
+      "c:sandstone/red_stairs": [
+        "minecraft:red_sandstone_stairs",
+        "minecraft:smooth_red_sandstone_stairs"
+      ],
+      "c:sandstone/slabs": [
+        "#c:sandstone/red_slabs",
+        "#c:sandstone/uncolored_slabs"
+      ],
+      "c:sandstone/stairs": [
+        "#c:sandstone/red_stairs",
+        "#c:sandstone/uncolored_stairs"
+      ],
+      "c:sandstone/uncolored_blocks": [
+        "minecraft:sandstone",
+        "minecraft:cut_sandstone",
+        "minecraft:chiseled_sandstone",
+        "minecraft:smooth_sandstone"
+      ],
+      "c:sandstone/uncolored_slabs": [
+        "minecraft:sandstone_slab",
+        "minecraft:cut_sandstone_slab",
+        "minecraft:smooth_sandstone_slab"
+      ],
+      "c:sandstone/uncolored_stairs": [
+        "minecraft:sandstone_stairs",
+        "minecraft:smooth_sandstone_stairs"
+      ],
+      "c:seeds": [
+        "#c:seeds/beetroot",
+        "#c:seeds/melon",
+        "#c:seeds/pumpkin",
+        "#c:seeds/torchflower",
+        "#c:seeds/wheat",
+        {
+          "id": "#forge:seeds",
+          "required": false
+        }
+      ],
+      "c:seeds/beetroot": [
+        "minecraft:beetroot_seeds",
+        {
+          "id": "#forge:seeds/beetroot",
+          "required": false
+        }
+      ],
+      "c:seeds/melon": [
+        "minecraft:melon_seeds",
+        {
+          "id": "#forge:seeds/melon",
+          "required": false
+        }
+      ],
+      "c:seeds/pumpkin": [
+        "minecraft:pumpkin_seeds",
+        {
+          "id": "#forge:seeds/pumpkin",
+          "required": false
+        }
+      ],
+      "c:seeds/torchflower": [
+        "minecraft:torchflower_seeds"
+      ],
+      "c:seeds/wheat": [
+        "minecraft:wheat_seeds",
+        {
+          "id": "#forge:seeds/wheat",
+          "required": false
+        }
+      ],
+      "c:shulker_boxes": [
+        "minecraft:shulker_box",
+        "minecraft:white_shulker_box",
+        "minecraft:orange_shulker_box",
+        "minecraft:magenta_shulker_box",
+        "minecraft:light_blue_shulker_box",
+        "minecraft:yellow_shulker_box",
+        "minecraft:lime_shulker_box",
+        "minecraft:pink_shulker_box",
+        "minecraft:gray_shulker_box",
+        "minecraft:light_gray_shulker_box",
+        "minecraft:cyan_shulker_box",
+        "minecraft:purple_shulker_box",
+        "minecraft:blue_shulker_box",
+        "minecraft:brown_shulker_box",
+        "minecraft:green_shulker_box",
+        "minecraft:red_shulker_box",
+        "minecraft:black_shulker_box"
+      ],
+      "c:slime_balls": [
+        "minecraft:slime_ball",
+        {
+          "id": "#c:slimeballs",
+          "required": false
+        },
+        {
+          "id": "#forge:slime_balls",
+          "required": false
+        }
+      ],
+      "c:slimeballs": [
+        "minecraft:slime_ball"
+      ],
+      "c:stones": [
+        "minecraft:andesite",
+        "minecraft:diorite",
+        "minecraft:granite",
+        "minecraft:stone",
+        "minecraft:deepslate",
+        "minecraft:tuff",
+        {
+          "id": "#forge:stone",
+          "required": false
+        }
+      ],
+      "c:storage_blocks": [
+        "#c:storage_blocks/bone_meal",
+        "#c:storage_blocks/coal",
+        "#c:storage_blocks/copper",
+        "#c:storage_blocks/diamond",
+        "#c:storage_blocks/dried_kelp",
+        "#c:storage_blocks/emerald",
+        "#c:storage_blocks/gold",
+        "#c:storage_blocks/iron",
+        "#c:storage_blocks/lapis",
+        "#c:storage_blocks/netherite",
+        "#c:storage_blocks/raw_copper",
+        "#c:storage_blocks/raw_gold",
+        "#c:storage_blocks/raw_iron",
+        "#c:storage_blocks/redstone",
+        "#c:storage_blocks/slime",
+        "#c:storage_blocks/wheat",
+        {
+          "id": "#forge:storage_blocks",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/bone_meal": [
+        "minecraft:bone_block"
+      ],
+      "c:storage_blocks/coal": [
+        "minecraft:coal_block",
+        {
+          "id": "#forge:storage_blocks/coal",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/copper": [
+        "minecraft:copper_block",
+        {
+          "id": "#forge:storage_blocks/copper",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/diamond": [
+        "minecraft:diamond_block",
+        {
+          "id": "#forge:storage_blocks/diamond",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/dried_kelp": [
+        "minecraft:dried_kelp_block"
+      ],
+      "c:storage_blocks/emerald": [
+        "minecraft:emerald_block",
+        {
+          "id": "#forge:storage_blocks/emerald",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/gold": [
+        "minecraft:gold_block",
+        {
+          "id": "#forge:storage_blocks/gold",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/iron": [
+        "minecraft:iron_block",
+        {
+          "id": "#forge:storage_blocks/iron",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/lapis": [
+        "minecraft:lapis_block",
+        {
+          "id": "#forge:storage_blocks/lapis",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/netherite": [
+        "minecraft:netherite_block",
+        {
+          "id": "#forge:storage_blocks/netherite",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/raw_copper": [
+        "minecraft:raw_copper_block",
+        {
+          "id": "#forge:storage_blocks/raw_copper",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/raw_gold": [
+        "minecraft:raw_gold_block",
+        {
+          "id": "#forge:storage_blocks/raw_gold",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/raw_iron": [
+        "minecraft:raw_iron_block",
+        {
+          "id": "#forge:storage_blocks/raw_iron",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/redstone": [
+        "minecraft:redstone_block",
+        {
+          "id": "#forge:storage_blocks/redstone",
+          "required": false
+        }
+      ],
+      "c:storage_blocks/slime": [
+        "minecraft:slime_block"
+      ],
+      "c:storage_blocks/wheat": [
+        "minecraft:hay_block"
+      ],
+      "c:strings": [
+        "minecraft:string",
+        {
+          "id": "#forge:strings",
+          "required": false
+        }
+      ],
+      "c:stripped_logs": [
+        "minecraft:stripped_acacia_log",
+        "minecraft:stripped_bamboo_block",
+        "minecraft:stripped_birch_log",
+        "minecraft:stripped_cherry_log",
+        "minecraft:stripped_dark_oak_log",
+        "minecraft:stripped_jungle_log",
+        "minecraft:stripped_mangrove_log",
+        "minecraft:stripped_oak_log",
+        "minecraft:stripped_spruce_log",
+        "minecraft:stripped_crimson_stem",
+        "minecraft:stripped_warped_stem"
+      ],
+      "c:stripped_woods": [
+        "minecraft:stripped_acacia_wood",
+        "minecraft:stripped_birch_wood",
+        "minecraft:stripped_cherry_wood",
+        "minecraft:stripped_dark_oak_wood",
+        "minecraft:stripped_jungle_wood",
+        "minecraft:stripped_mangrove_wood",
+        "minecraft:stripped_oak_wood",
+        "minecraft:stripped_spruce_wood",
+        "minecraft:stripped_crimson_hyphae",
+        "minecraft:stripped_warped_hyphae"
+      ],
+      "c:tools": [
+        "#minecraft:axes",
+        "#minecraft:hoes",
+        "#minecraft:pickaxes",
+        "#minecraft:shovels",
+        "#minecraft:swords",
+        "#c:tools/bow",
+        "#c:tools/brush",
+        "#c:tools/crossbow",
+        "#c:tools/fishing_rod",
+        "#c:tools/igniter",
+        "#c:tools/shear",
+        "#c:tools/shield",
+        "#c:tools/spear",
+        "#c:tools/mace",
+        "#c:tools/wrench",
+        "#c:tools/mining_tool",
+        "#c:tools/melee_weapon",
+        "#c:tools/ranged_weapon",
+        {
+          "id": "#forge:tools",
+          "required": false
+        }
+      ],
+      "c:tools/bow": [
+        "minecraft:bow",
+        {
+          "id": "#forge:tools/bows",
+          "required": false
+        },
+        {
+          "id": "#c:tools/bows",
+          "required": false
+        }
+      ],
+      "c:tools/brush": [
+        "minecraft:brush",
+        {
+          "id": "#forge:tools/brushes",
+          "required": false
+        },
+        {
+          "id": "#c:tools/brushes",
+          "required": false
+        }
+      ],
+      "c:tools/crossbow": [
+        "minecraft:crossbow",
+        {
+          "id": "#forge:tools/crossbows",
+          "required": false
+        },
+        {
+          "id": "#c:tools/crossbows",
+          "required": false
+        }
+      ],
+      "c:tools/fishing_rod": [
+        "minecraft:fishing_rod",
+        {
+          "id": "#forge:tools/fishing_rods",
+          "required": false
+        },
+        {
+          "id": "#c:tools/fishing_rods",
+          "required": false
+        }
+      ],
+      "c:tools/igniter": [
+        "minecraft:flint_and_steel"
+      ],
+      "c:tools/mace": [
+        "minecraft:mace"
+      ],
+      "c:tools/melee_weapon": [
+        "minecraft:mace",
+        "minecraft:trident",
+        "minecraft:wooden_sword",
+        "minecraft:stone_sword",
+        "minecraft:golden_sword",
+        "minecraft:iron_sword",
+        "minecraft:diamond_sword",
+        "minecraft:netherite_sword",
+        "minecraft:wooden_axe",
+        "minecraft:stone_axe",
+        "minecraft:golden_axe",
+        "minecraft:iron_axe",
+        "minecraft:diamond_axe",
+        "minecraft:netherite_axe"
+      ],
+      "c:tools/mining_tool": [
+        "minecraft:wooden_pickaxe",
+        "minecraft:stone_pickaxe",
+        "minecraft:golden_pickaxe",
+        "minecraft:iron_pickaxe",
+        "minecraft:diamond_pickaxe",
+        "minecraft:netherite_pickaxe"
+      ],
+      "c:tools/ranged_weapon": [
+        "minecraft:bow",
+        "minecraft:crossbow",
+        "minecraft:trident"
+      ],
+      "c:tools/shear": [
+        "minecraft:shears",
+        {
+          "id": "#forge:shears",
+          "required": false
+        },
+        {
+          "id": "#forge:tools/shears",
+          "required": false
+        },
+        {
+          "id": "#c:tools/shears",
+          "required": false
+        }
+      ],
+      "c:tools/shield": [
+        "minecraft:shield",
+        {
+          "id": "#forge:tools/shields",
+          "required": false
+        },
+        {
+          "id": "#c:tools/shields",
+          "required": false
+        }
+      ],
+      "c:tools/spear": [
+        "minecraft:trident",
+        {
+          "id": "#forge:tools/tridents",
+          "required": false
+        },
+        {
+          "id": "#forge:tools/tridents",
+          "required": false
+        },
+        {
+          "id": "#c:tools/tridents",
+          "required": false
+        }
+      ],
+      "c:tools/wrench": [],
+      "c:villager_job_sites": [
+        "minecraft:barrel",
+        "minecraft:blast_furnace",
+        "minecraft:brewing_stand",
+        "minecraft:cartography_table",
+        "minecraft:cauldron",
+        "minecraft:composter",
+        "minecraft:fletching_table",
+        "minecraft:grindstone",
+        "minecraft:lectern",
+        "minecraft:loom",
+        "minecraft:smithing_table",
+        "minecraft:smoker",
+        "minecraft:stonecutter"
+      ],
+      "minecraft:armadillo_food": [
+        "minecraft:spider_eye"
+      ],
+      "minecraft:axes": [
+        "minecraft:diamond_axe",
+        "minecraft:stone_axe",
+        "minecraft:golden_axe",
+        "minecraft:netherite_axe",
+        "minecraft:wooden_axe",
+        "minecraft:iron_axe"
+      ],
+      "minecraft:axolotl_food": [
+        "minecraft:tropical_fish_bucket"
+      ],
+      "minecraft:bee_food": [
+        "#minecraft:flowers"
+      ],
+      "minecraft:camel_food": [
+        "minecraft:cactus"
+      ],
+      "minecraft:cat_food": [
+        "minecraft:cod",
+        "minecraft:salmon"
+      ],
+      "minecraft:chest_armor": [
+        "minecraft:leather_chestplate",
+        "minecraft:chainmail_chestplate",
+        "minecraft:golden_chestplate",
+        "minecraft:iron_chestplate",
+        "minecraft:diamond_chestplate",
+        "minecraft:netherite_chestplate"
+      ],
+      "minecraft:chicken_food": [
+        "minecraft:wheat_seeds",
+        "minecraft:melon_seeds",
+        "minecraft:pumpkin_seeds",
+        "minecraft:beetroot_seeds",
+        "minecraft:torchflower_seeds",
+        "minecraft:pitcher_pod"
+      ],
+      "minecraft:coal_ores": [
+        "minecraft:coal_ore",
+        "minecraft:deepslate_coal_ore"
+      ],
+      "minecraft:copper_ores": [
+        "minecraft:copper_ore",
+        "minecraft:deepslate_copper_ore"
+      ],
+      "minecraft:cow_food": [
+        "minecraft:wheat"
+      ],
+      "minecraft:diamond_ores": [
+        "minecraft:diamond_ore",
+        "minecraft:deepslate_diamond_ore"
+      ],
+      "minecraft:emerald_ores": [
+        "minecraft:emerald_ore",
+        "minecraft:deepslate_emerald_ore"
+      ],
+      "minecraft:enchantable/armor": [
+        "#minecraft:enchantable/foot_armor",
+        "#minecraft:enchantable/leg_armor",
+        "#minecraft:enchantable/chest_armor",
+        "#minecraft:enchantable/head_armor"
+      ],
+      "minecraft:enchantable/bow": [
+        "minecraft:bow"
+      ],
+      "minecraft:enchantable/chest_armor": [
+        "#minecraft:chest_armor"
+      ],
+      "minecraft:enchantable/crossbow": [
+        "minecraft:crossbow"
+      ],
+      "minecraft:enchantable/durability": [
+        "#minecraft:foot_armor",
+        "#minecraft:leg_armor",
+        "#minecraft:chest_armor",
+        "#minecraft:head_armor",
+        "minecraft:elytra",
+        "minecraft:shield",
+        "#minecraft:swords",
+        "#minecraft:axes",
+        "#minecraft:pickaxes",
+        "#minecraft:shovels",
+        "#minecraft:hoes",
+        "minecraft:bow",
+        "minecraft:crossbow",
+        "minecraft:trident",
+        "minecraft:flint_and_steel",
+        "minecraft:shears",
+        "minecraft:brush",
+        "minecraft:fishing_rod",
+        "minecraft:carrot_on_a_stick",
+        "minecraft:warped_fungus_on_a_stick",
+        "minecraft:mace"
+      ],
+      "minecraft:enchantable/equippable": [
+        "#minecraft:foot_armor",
+        "#minecraft:leg_armor",
+        "#minecraft:chest_armor",
+        "#minecraft:head_armor",
+        "minecraft:elytra",
+        "#minecraft:skulls",
+        "minecraft:carved_pumpkin"
+      ],
+      "minecraft:enchantable/fire_aspect": [
+        "#minecraft:enchantable/sword",
+        "minecraft:mace"
+      ],
+      "minecraft:enchantable/fishing": [
+        "minecraft:fishing_rod"
+      ],
+      "minecraft:enchantable/foot_armor": [
+        "#minecraft:foot_armor"
+      ],
+      "minecraft:enchantable/head_armor": [
+        "#minecraft:head_armor"
+      ],
+      "minecraft:enchantable/leg_armor": [
+        "#minecraft:leg_armor"
+      ],
+      "minecraft:enchantable/mace": [
+        "minecraft:mace"
+      ],
+      "minecraft:enchantable/mining": [
+        "#minecraft:axes",
+        "#minecraft:pickaxes",
+        "#minecraft:shovels",
+        "#minecraft:hoes",
+        "minecraft:shears"
+      ],
+      "minecraft:enchantable/mining_loot": [
+        "#minecraft:axes",
+        "#minecraft:pickaxes",
+        "#minecraft:shovels",
+        "#minecraft:hoes"
+      ],
+      "minecraft:enchantable/sharp_weapon": [
+        "#minecraft:swords",
+        "#minecraft:axes"
+      ],
+      "minecraft:enchantable/sword": [
+        "#minecraft:swords"
+      ],
+      "minecraft:enchantable/trident": [
+        "minecraft:trident"
+      ],
+      "minecraft:enchantable/vanishing": [
+        "#minecraft:enchantable/durability",
+        "minecraft:compass",
+        "minecraft:carved_pumpkin",
+        "#minecraft:skulls"
+      ],
+      "minecraft:enchantable/weapon": [
+        "#minecraft:enchantable/sharp_weapon",
+        "minecraft:mace"
+      ],
+      "minecraft:flowers": [
+        "#minecraft:small_flowers",
+        "#minecraft:tall_flowers",
+        "minecraft:flowering_azalea_leaves",
+        "minecraft:flowering_azalea",
+        "minecraft:mangrove_propagule",
+        "minecraft:cherry_leaves",
+        "minecraft:pink_petals",
+        "minecraft:chorus_flower",
+        "minecraft:spore_blossom"
+      ],
+      "minecraft:foot_armor": [
+        "minecraft:leather_boots",
+        "minecraft:chainmail_boots",
+        "minecraft:golden_boots",
+        "minecraft:iron_boots",
+        "minecraft:diamond_boots",
+        "minecraft:netherite_boots"
+      ],
+      "minecraft:fox_food": [
+        "minecraft:sweet_berries",
+        "minecraft:glow_berries"
+      ],
+      "minecraft:frog_food": [
+        "minecraft:slime_ball"
+      ],
+      "minecraft:goat_food": [
+        "minecraft:wheat"
+      ],
+      "minecraft:gold_ores": [
+        "minecraft:gold_ore",
+        "minecraft:nether_gold_ore",
+        "minecraft:deepslate_gold_ore"
+      ],
+      "minecraft:head_armor": [
+        "minecraft:leather_helmet",
+        "minecraft:chainmail_helmet",
+        "minecraft:golden_helmet",
+        "minecraft:iron_helmet",
+        "minecraft:diamond_helmet",
+        "minecraft:netherite_helmet",
+        "minecraft:turtle_helmet"
+      ],
+      "minecraft:hoes": [
+        "minecraft:diamond_hoe",
+        "minecraft:stone_hoe",
+        "minecraft:golden_hoe",
+        "minecraft:netherite_hoe",
+        "minecraft:wooden_hoe",
+        "minecraft:iron_hoe"
+      ],
+      "minecraft:hoglin_food": [
+        "minecraft:crimson_fungus"
+      ],
+      "minecraft:horse_food": [
+        "minecraft:wheat",
+        "minecraft:sugar",
+        "minecraft:hay_block",
+        "minecraft:apple",
+        "minecraft:golden_carrot",
+        "minecraft:golden_apple",
+        "minecraft:enchanted_golden_apple"
+      ],
+      "minecraft:iron_ores": [
+        "minecraft:iron_ore",
+        "minecraft:deepslate_iron_ore"
+      ],
+      "minecraft:lapis_ores": [
+        "minecraft:lapis_ore",
+        "minecraft:deepslate_lapis_ore"
+      ],
+      "minecraft:leg_armor": [
+        "minecraft:leather_leggings",
+        "minecraft:chainmail_leggings",
+        "minecraft:golden_leggings",
+        "minecraft:iron_leggings",
+        "minecraft:diamond_leggings",
+        "minecraft:netherite_leggings"
+      ],
+      "minecraft:llama_food": [
+        "minecraft:wheat",
+        "minecraft:hay_block"
+      ],
+      "minecraft:meat": [
+        "minecraft:beef",
+        "minecraft:chicken",
+        "minecraft:cooked_beef",
+        "minecraft:cooked_chicken",
+        "minecraft:cooked_mutton",
+        "minecraft:cooked_porkchop",
+        "minecraft:cooked_rabbit",
+        "minecraft:mutton",
+        "minecraft:porkchop",
+        "minecraft:rabbit",
+        "minecraft:rotten_flesh"
+      ],
+      "minecraft:ocelot_food": [
+        "minecraft:cod",
+        "minecraft:salmon"
+      ],
+      "minecraft:panda_food": [
+        "minecraft:bamboo"
+      ],
+      "minecraft:parrot_food": [
+        "minecraft:wheat_seeds",
+        "minecraft:melon_seeds",
+        "minecraft:pumpkin_seeds",
+        "minecraft:beetroot_seeds",
+        "minecraft:torchflower_seeds",
+        "minecraft:pitcher_pod"
+      ],
+      "minecraft:pickaxes": [
+        "minecraft:diamond_pickaxe",
+        "minecraft:stone_pickaxe",
+        "minecraft:golden_pickaxe",
+        "minecraft:netherite_pickaxe",
+        "minecraft:wooden_pickaxe",
+        "minecraft:iron_pickaxe"
+      ],
+      "minecraft:pig_food": [
+        "minecraft:carrot",
+        "minecraft:potato",
+        "minecraft:beetroot"
+      ],
+      "minecraft:piglin_food": [
+        "minecraft:porkchop",
+        "minecraft:cooked_porkchop"
+      ],
+      "minecraft:rabbit_food": [
+        "minecraft:carrot",
+        "minecraft:golden_carrot",
+        "minecraft:dandelion"
+      ],
+      "minecraft:redstone_ores": [
+        "minecraft:redstone_ore",
+        "minecraft:deepslate_redstone_ore"
+      ],
+      "minecraft:sheep_food": [
+        "minecraft:wheat"
+      ],
+      "minecraft:shovels": [
+        "minecraft:diamond_shovel",
+        "minecraft:stone_shovel",
+        "minecraft:golden_shovel",
+        "minecraft:netherite_shovel",
+        "minecraft:wooden_shovel",
+        "minecraft:iron_shovel"
+      ],
+      "minecraft:skulls": [
+        "minecraft:player_head",
+        "minecraft:creeper_head",
+        "minecraft:zombie_head",
+        "minecraft:skeleton_skull",
+        "minecraft:wither_skeleton_skull",
+        "minecraft:dragon_head",
+        "minecraft:piglin_head"
+      ],
+      "minecraft:small_flowers": [
+        "minecraft:dandelion",
+        "minecraft:poppy",
+        "minecraft:blue_orchid",
+        "minecraft:allium",
+        "minecraft:azure_bluet",
+        "minecraft:red_tulip",
+        "minecraft:orange_tulip",
+        "minecraft:white_tulip",
+        "minecraft:pink_tulip",
+        "minecraft:oxeye_daisy",
+        "minecraft:cornflower",
+        "minecraft:lily_of_the_valley",
+        "minecraft:wither_rose",
+        "minecraft:torchflower"
+      ],
+      "minecraft:sniffer_food": [
+        "minecraft:torchflower_seeds"
+      ],
+      "minecraft:strider_food": [
+        "minecraft:warped_fungus"
+      ],
+      "minecraft:swords": [
+        "minecraft:diamond_sword",
+        "minecraft:stone_sword",
+        "minecraft:golden_sword",
+        "minecraft:netherite_sword",
+        "minecraft:wooden_sword",
+        "minecraft:iron_sword"
+      ],
+      "minecraft:tall_flowers": [
+        "minecraft:sunflower",
+        "minecraft:lilac",
+        "minecraft:peony",
+        "minecraft:rose_bush",
+        "minecraft:pitcher_plant"
+      ],
+      "minecraft:turtle_food": [
+        "minecraft:seagrass"
+      ],
+      "minecraft:wolf_food": [
+        "#minecraft:meat"
+      ],
+      "minecraft:wooden_fences": [
+        "minecraft:oak_fence",
+        "minecraft:acacia_fence",
+        "minecraft:dark_oak_fence",
+        "minecraft:spruce_fence",
+        "minecraft:birch_fence",
+        "minecraft:jungle_fence",
+        "minecraft:crimson_fence",
+        "minecraft:warped_fence",
+        "minecraft:mangrove_fence",
+        "minecraft:bamboo_fence",
+        "minecraft:cherry_fence"
+      ]
+    }
+  }
+}

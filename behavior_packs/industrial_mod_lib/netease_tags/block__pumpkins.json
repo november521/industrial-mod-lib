@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "c:pumpkins",
+  "items": [
+    "#c:pumpkins/carved",
+    "#c:pumpkins/jack_o_lanterns",
+    "#c:pumpkins/normal"
+  ]
+}

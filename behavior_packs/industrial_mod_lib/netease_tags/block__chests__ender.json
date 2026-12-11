@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:chests/ender",
+  "items": [
+    "minecraft:ender_chest"
+  ]
+}

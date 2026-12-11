@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:dusts",
+  "items": [
+    "#c:dusts/glowstone",
+    "#c:dusts/redstone"
+  ]
+}

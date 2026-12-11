@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:gunpowders",
+  "items": [
+    "minecraft:gunpowder"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "c:foods/vegetable",
+  "items": [
+    "minecraft:beetroot",
+    "minecraft:carrot",
+    "minecraft:golden_carrot",
+    "minecraft:potato"
+  ]
+}

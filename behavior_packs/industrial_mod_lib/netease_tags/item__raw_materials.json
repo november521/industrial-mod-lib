@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "c:raw_materials",
+  "items": [
+    "#c:raw_materials/copper",
+    "#c:raw_materials/gold",
+    "#c:raw_materials/iron"
+  ]
+}

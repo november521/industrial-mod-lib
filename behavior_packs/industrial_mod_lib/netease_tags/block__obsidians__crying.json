@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:obsidians/crying",
+  "items": [
+    "minecraft:crying_obsidian"
+  ]
+}

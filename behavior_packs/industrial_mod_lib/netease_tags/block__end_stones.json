@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:end_stones",
+  "items": [
+    "minecraft:end_stone"
+  ]
+}

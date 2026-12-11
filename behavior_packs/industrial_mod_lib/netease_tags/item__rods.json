@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "c:rods",
+  "items": [
+    "#c:rods/blaze",
+    "#c:rods/breeze",
+    "#c:rods/wooden"
+  ]
+}

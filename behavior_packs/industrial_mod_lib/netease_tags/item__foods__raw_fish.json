@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "c:foods/raw_fish",
+  "items": [
+    "minecraft:cod",
+    "minecraft:pufferfish",
+    "minecraft:salmon",
+    "minecraft:tropical_fish"
+  ]
+}

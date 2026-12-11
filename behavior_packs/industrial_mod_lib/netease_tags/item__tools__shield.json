@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:tools/shield",
+  "items": [
+    "minecraft:shield"
+  ]
+}

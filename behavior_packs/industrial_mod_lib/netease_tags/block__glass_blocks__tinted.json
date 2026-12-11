@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:glass_blocks/tinted",
+  "items": [
+    "minecraft:tinted_glass"
+  ]
+}

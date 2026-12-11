@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:barrels/wooden",
+  "items": [
+    "minecraft:barrel"
+  ]
+}

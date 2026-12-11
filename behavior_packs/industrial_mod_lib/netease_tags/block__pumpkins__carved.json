@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:pumpkins/carved",
+  "items": [
+    "minecraft:carved_pumpkin"
+  ]
+}

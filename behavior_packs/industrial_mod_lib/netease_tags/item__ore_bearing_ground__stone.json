@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:ore_bearing_ground/stone",
+  "items": [
+    "minecraft:stone"
+  ]
+}

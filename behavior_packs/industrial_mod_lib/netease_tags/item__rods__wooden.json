@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:rods/wooden",
+  "items": [
+    "minecraft:stick"
+  ]
+}

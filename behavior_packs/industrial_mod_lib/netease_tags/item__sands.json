@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:sands",
+  "items": [
+    "#c:sands/colorless",
+    "#c:sands/red"
+  ]
+}

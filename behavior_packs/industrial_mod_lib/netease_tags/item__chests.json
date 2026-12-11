@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "c:chests",
+  "items": [
+    "#c:chests/ender",
+    "#c:chests/trapped",
+    "#c:chests/wooden"
+  ]
+}

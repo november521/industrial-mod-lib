@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "c:foods/raw_meat",
+  "items": [
+    "minecraft:beef",
+    "minecraft:chicken",
+    "minecraft:mutton",
+    "minecraft:porkchop",
+    "minecraft:rabbit"
+  ]
+}

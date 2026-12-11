@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "iml_tag_example:make_sample"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PI"
+    ],
+    "key": {
+      "P": {
+        "item": "minecraft:paper"
+      },
+      "I": {
+        "tag": "c:ingots"
+      }
+    },
+    "result": {
+      "item": "iml_tag_example:sample_iron_ingot",
+      "count": 1
+    }
+  }
+}

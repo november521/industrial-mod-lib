@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:ore_bearing_ground/netherrack",
+  "items": [
+    "minecraft:netherrack"
+  ]
+}

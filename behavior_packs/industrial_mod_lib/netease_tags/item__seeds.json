@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "c:seeds",
+  "items": [
+    "#c:seeds/beetroot",
+    "#c:seeds/melon",
+    "#c:seeds/pumpkin",
+    "#c:seeds/torchflower",
+    "#c:seeds/wheat"
+  ]
+}

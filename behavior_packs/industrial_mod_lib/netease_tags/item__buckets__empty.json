@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:buckets/empty",
+  "items": [
+    "minecraft:bucket"
+  ]
+}

@@ -1,0 +1,2786 @@
+{
+  "block": {
+    "summary": {
+      "empty": 3,
+      "mapped": 96,
+      "partial": 16
+    },
+    "tags": {
+      "c:barrels": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:barrels"
+        ]
+      },
+      "c:barrels/wooden": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:barrels/wooden"
+        ]
+      },
+      "c:bookshelves": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:bookshelves"
+        ]
+      },
+      "c:budding_blocks": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:buds": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:chains": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:chests": {
+        "status": "mapped",
+        "members": 3,
+        "absent_optional_references": [
+          "#forge:chests"
+        ]
+      },
+      "c:chests/ender": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:chests/ender"
+        ]
+      },
+      "c:chests/trapped": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:chests/trapped"
+        ]
+      },
+      "c:chests/wooden": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:chests/wooden"
+        ]
+      },
+      "c:clusters": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:cobblestones": {
+        "status": "mapped",
+        "members": 4,
+        "absent_optional_references": [
+          "#forge:cobblestone"
+        ]
+      },
+      "c:cobblestones/deepslate": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/deepslate"
+        ]
+      },
+      "c:cobblestones/infested": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/infested"
+        ]
+      },
+      "c:cobblestones/mossy": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/mossy"
+        ]
+      },
+      "c:cobblestones/normal": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/normal"
+        ]
+      },
+      "c:concretes": {
+        "status": "mapped",
+        "members": 16
+      },
+      "c:dyed": {
+        "status": "mapped",
+        "members": 163,
+        "covered_as_group": [
+          "minecraft:black_banner",
+          "minecraft:black_bed",
+          "minecraft:black_wall_banner",
+          "minecraft:blue_banner",
+          "minecraft:blue_bed",
+          "minecraft:blue_wall_banner",
+          "minecraft:brown_banner",
+          "minecraft:brown_bed",
+          "minecraft:brown_wall_banner",
+          "minecraft:cyan_banner",
+          "minecraft:cyan_bed",
+          "minecraft:cyan_wall_banner",
+          "minecraft:gray_banner",
+          "minecraft:gray_bed",
+          "minecraft:gray_wall_banner",
+          "minecraft:green_banner",
+          "minecraft:green_bed",
+          "minecraft:green_wall_banner",
+          "minecraft:light_blue_banner",
+          "minecraft:light_blue_bed",
+          "minecraft:light_blue_wall_banner",
+          "minecraft:light_gray_banner",
+          "minecraft:light_gray_bed",
+          "minecraft:light_gray_wall_banner",
+          "minecraft:lime_banner",
+          "minecraft:lime_bed",
+          "minecraft:lime_wall_banner",
+          "minecraft:magenta_banner",
+          "minecraft:magenta_bed",
+          "minecraft:magenta_wall_banner",
+          "minecraft:orange_banner",
+          "minecraft:orange_bed",
+          "minecraft:orange_wall_banner",
+          "minecraft:pink_banner",
+          "minecraft:pink_bed",
+          "minecraft:pink_wall_banner",
+          "minecraft:purple_banner",
+          "minecraft:purple_bed",
+          "minecraft:purple_wall_banner",
+          "minecraft:red_banner",
+          "minecraft:red_bed",
+          "minecraft:red_wall_banner",
+          "minecraft:white_banner",
+          "minecraft:white_bed",
+          "minecraft:white_wall_banner",
+          "minecraft:yellow_banner",
+          "minecraft:yellow_bed",
+          "minecraft:yellow_wall_banner"
+        ]
+      },
+      "c:dyed/black": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:black_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:black_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:black_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/black",
+          "#forge:stained_glass/black"
+        ]
+      },
+      "c:dyed/blue": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:blue_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:blue_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:blue_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/blue",
+          "#forge:stained_glass/blue"
+        ]
+      },
+      "c:dyed/brown": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:brown_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:brown_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:brown_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/brown",
+          "#forge:stained_glass/brown"
+        ]
+      },
+      "c:dyed/cyan": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:cyan_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:cyan_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:cyan_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/cyan",
+          "#forge:stained_glass/cyan"
+        ]
+      },
+      "c:dyed/gray": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:gray_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:gray_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:gray_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/gray",
+          "#forge:stained_glass/gray"
+        ]
+      },
+      "c:dyed/green": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:green_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:green_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:green_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/green",
+          "#forge:stained_glass/green"
+        ]
+      },
+      "c:dyed/light_blue": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:light_blue_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:light_blue_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:light_blue_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/light_blue",
+          "#forge:stained_glass/light_blue"
+        ]
+      },
+      "c:dyed/light_gray": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:light_gray_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:light_gray_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:light_gray_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/light_gray",
+          "#forge:stained_glass/light_gray"
+        ]
+      },
+      "c:dyed/lime": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:lime_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:lime_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:lime_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/lime",
+          "#forge:stained_glass/lime"
+        ]
+      },
+      "c:dyed/magenta": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:magenta_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:magenta_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:magenta_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/magenta",
+          "#forge:stained_glass/magenta"
+        ]
+      },
+      "c:dyed/orange": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:orange_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:orange_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:orange_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/orange",
+          "#forge:stained_glass/orange"
+        ]
+      },
+      "c:dyed/pink": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:pink_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:pink_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:pink_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/pink",
+          "#forge:stained_glass/pink"
+        ]
+      },
+      "c:dyed/purple": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:purple_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:purple_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:purple_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/purple",
+          "#forge:stained_glass/purple"
+        ]
+      },
+      "c:dyed/red": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:red_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:red_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:red_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/red",
+          "#forge:stained_glass/red"
+        ]
+      },
+      "c:dyed/white": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:white_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:white_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:white_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/white",
+          "#forge:stained_glass/white"
+        ]
+      },
+      "c:dyed/yellow": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:yellow_banner": "基岩版 minecraft:standing_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:yellow_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:yellow_wall_banner": "基岩版 minecraft:wall_banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/yellow",
+          "#forge:stained_glass/yellow"
+        ]
+      },
+      "c:end_stones": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:end_stones"
+        ]
+      },
+      "c:fence_gates": {
+        "status": "mapped",
+        "members": 11,
+        "absent_optional_references": [
+          "#forge:fence_gates"
+        ]
+      },
+      "c:fence_gates/wooden": {
+        "status": "mapped",
+        "members": 11,
+        "absent_optional_references": [
+          "#forge:fence_gates/wooden"
+        ]
+      },
+      "c:fences": {
+        "status": "mapped",
+        "members": 12,
+        "absent_optional_references": [
+          "#forge:fences"
+        ]
+      },
+      "c:fences/nether_brick": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:fences/nether_brick"
+        ]
+      },
+      "c:fences/wooden": {
+        "status": "mapped",
+        "members": 11,
+        "absent_optional_references": [
+          "#forge:fences/wooden"
+        ]
+      },
+      "c:glass_blocks": {
+        "status": "mapped",
+        "members": 18,
+        "absent_optional_references": [
+          "#forge:glass"
+        ]
+      },
+      "c:glass_blocks/cheap": {
+        "status": "mapped",
+        "members": 17,
+        "absent_optional_references": [
+          "#forge:glass_silica"
+        ]
+      },
+      "c:glass_blocks/colorless": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:glass_colorless"
+        ]
+      },
+      "c:glass_blocks/tinted": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:glass_tinted"
+        ]
+      },
+      "c:glass_panes": {
+        "status": "mapped",
+        "members": 17
+      },
+      "c:glass_panes/colorless": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:glass_panes_colorless"
+        ]
+      },
+      "c:glazed_terracottas": {
+        "status": "mapped",
+        "members": 16
+      },
+      "c:gravels": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gravel"
+        ]
+      },
+      "c:hidden_from_recipe_viewers": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:netherracks": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:netherrack"
+        ]
+      },
+      "c:obsidians": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:obsidian"
+        ]
+      },
+      "c:obsidians/crying": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:obsidians/normal": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:ore_bearing_ground/deepslate": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_bearing_ground/deepslate"
+        ]
+      },
+      "c:ore_bearing_ground/netherrack": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_bearing_ground/netherrack"
+        ]
+      },
+      "c:ore_bearing_ground/stone": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_bearing_ground/stone"
+        ]
+      },
+      "c:ore_rates/dense": {
+        "status": "mapped",
+        "members": 8,
+        "absent_optional_references": [
+          "#forge:ore_rates/dense"
+        ]
+      },
+      "c:ore_rates/singular": {
+        "status": "mapped",
+        "members": 12,
+        "absent_optional_references": [
+          "#forge:ore_rates/singular"
+        ]
+      },
+      "c:ore_rates/sparse": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_rates/sparse"
+        ]
+      },
+      "c:ores": {
+        "status": "mapped",
+        "members": 21,
+        "absent_optional_references": [
+          "#forge:ores"
+        ]
+      },
+      "c:ores/coal": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/coal"
+        ]
+      },
+      "c:ores/copper": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/copper"
+        ]
+      },
+      "c:ores/diamond": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/diamond"
+        ]
+      },
+      "c:ores/emerald": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/emerald"
+        ]
+      },
+      "c:ores/gold": {
+        "status": "mapped",
+        "members": 3,
+        "absent_optional_references": [
+          "#forge:ores/gold"
+        ]
+      },
+      "c:ores/iron": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/iron"
+        ]
+      },
+      "c:ores/lapis": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/lapis"
+        ]
+      },
+      "c:ores/netherite_scrap": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ores/netherite_scrap"
+        ]
+      },
+      "c:ores/quartz": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ores/quartz"
+        ]
+      },
+      "c:ores/redstone": {
+        "status": "mapped",
+        "members": 4,
+        "absent_optional_references": [
+          "#forge:ores/redstone"
+        ]
+      },
+      "c:ores_in_ground/deepslate": {
+        "status": "mapped",
+        "members": 9,
+        "absent_optional_references": [
+          "#forge:ores_in_ground/deepslate"
+        ]
+      },
+      "c:ores_in_ground/netherrack": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores_in_ground/netherrack"
+        ]
+      },
+      "c:ores_in_ground/stone": {
+        "status": "mapped",
+        "members": 9,
+        "absent_optional_references": [
+          "#forge:ores_in_ground/stone"
+        ]
+      },
+      "c:player_workstations/crafting_tables": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:player_workstations/furnaces": {
+        "status": "mapped",
+        "members": 2
+      },
+      "c:pumpkins": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:pumpkins/carved": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:pumpkins/jack_o_lanterns": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:pumpkins/normal": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:relocation_not_supported": {
+        "status": "empty",
+        "members": 0,
+        "absent_optional_references": [
+          "#forge:immovable",
+          "#forge:relocation_not_supported"
+        ]
+      },
+      "c:ropes": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:sands": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:sand"
+        ]
+      },
+      "c:sands/colorless": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:sand/colorless"
+        ]
+      },
+      "c:sands/red": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:sand/red"
+        ]
+      },
+      "c:sandstone/blocks": {
+        "status": "mapped",
+        "members": 8,
+        "absent_optional_references": [
+          "#forge:sandstone"
+        ]
+      },
+      "c:sandstone/red_blocks": {
+        "status": "mapped",
+        "members": 4
+      },
+      "c:sandstone/red_slabs": {
+        "status": "mapped",
+        "members": 6
+      },
+      "c:sandstone/red_stairs": {
+        "status": "mapped",
+        "members": 2
+      },
+      "c:sandstone/slabs": {
+        "status": "mapped",
+        "members": 12
+      },
+      "c:sandstone/stairs": {
+        "status": "mapped",
+        "members": 4
+      },
+      "c:sandstone/uncolored_blocks": {
+        "status": "mapped",
+        "members": 4
+      },
+      "c:sandstone/uncolored_slabs": {
+        "status": "mapped",
+        "members": 6
+      },
+      "c:sandstone/uncolored_stairs": {
+        "status": "mapped",
+        "members": 2
+      },
+      "c:skulls": {
+        "status": "mapped",
+        "members": 7,
+        "covered_as_group": [
+          "minecraft:creeper_head",
+          "minecraft:creeper_wall_head",
+          "minecraft:dragon_head",
+          "minecraft:dragon_wall_head",
+          "minecraft:piglin_head",
+          "minecraft:piglin_wall_head",
+          "minecraft:player_head",
+          "minecraft:player_wall_head",
+          "minecraft:skeleton_skull",
+          "minecraft:skeleton_wall_skull",
+          "minecraft:wither_skeleton_skull",
+          "minecraft:wither_skeleton_wall_skull",
+          "minecraft:zombie_head",
+          "minecraft:zombie_wall_head"
+        ]
+      },
+      "c:stones": {
+        "status": "mapped",
+        "members": 6,
+        "absent_optional_references": [
+          "#forge:stone"
+        ]
+      },
+      "c:storage_blocks": {
+        "status": "mapped",
+        "members": 16,
+        "absent_optional_references": [
+          "#forge:storage_blocks"
+        ]
+      },
+      "c:storage_blocks/bone_meal": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:storage_blocks/coal": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/coal"
+        ]
+      },
+      "c:storage_blocks/copper": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/copper"
+        ]
+      },
+      "c:storage_blocks/diamond": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/diamond"
+        ]
+      },
+      "c:storage_blocks/dried_kelp": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:storage_blocks/emerald": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/emerald"
+        ]
+      },
+      "c:storage_blocks/gold": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/gold"
+        ]
+      },
+      "c:storage_blocks/iron": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/iron"
+        ]
+      },
+      "c:storage_blocks/lapis": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/lapis"
+        ]
+      },
+      "c:storage_blocks/netherite": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/netherite"
+        ]
+      },
+      "c:storage_blocks/raw_copper": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/raw_copper"
+        ]
+      },
+      "c:storage_blocks/raw_gold": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/raw_gold"
+        ]
+      },
+      "c:storage_blocks/raw_iron": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/raw_iron"
+        ]
+      },
+      "c:storage_blocks/redstone": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/redstone"
+        ]
+      },
+      "c:storage_blocks/slime": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:storage_blocks/wheat": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:stripped_logs": {
+        "status": "mapped",
+        "members": 11
+      },
+      "c:stripped_woods": {
+        "status": "mapped",
+        "members": 10
+      },
+      "c:villager_job_sites": {
+        "status": "mapped",
+        "members": 15,
+        "covered_as_group": [
+          "minecraft:cauldron",
+          "minecraft:lava_cauldron",
+          "minecraft:powder_snow_cauldron",
+          "minecraft:water_cauldron"
+        ]
+      },
+      "minecraft:coal_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:copper_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:diamond_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:emerald_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:gold_ores": {
+        "status": "mapped",
+        "members": 3
+      },
+      "minecraft:iron_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:lapis_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:redstone_ores": {
+        "status": "mapped",
+        "members": 4
+      },
+      "minecraft:wooden_fences": {
+        "status": "mapped",
+        "members": 11
+      }
+    }
+  },
+  "item": {
+    "summary": {
+      "empty": 9,
+      "mapped": 220,
+      "partial": 16
+    },
+    "tags": {
+      "c:animal_foods": {
+        "status": "mapped",
+        "members": 65
+      },
+      "c:armors": {
+        "status": "mapped",
+        "members": 25,
+        "absent_optional_references": [
+          "#forge:armors"
+        ]
+      },
+      "c:barrels": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:barrels"
+        ]
+      },
+      "c:barrels/wooden": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:barrels/wooden"
+        ]
+      },
+      "c:bones": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:bones"
+        ]
+      },
+      "c:bookshelves": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:bookshelves"
+        ]
+      },
+      "c:bricks": {
+        "status": "mapped",
+        "members": 2
+      },
+      "c:bricks/nether": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ingots/nether_brick"
+        ]
+      },
+      "c:bricks/normal": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ingots/brick"
+        ]
+      },
+      "c:buckets": {
+        "status": "mapped",
+        "members": 11
+      },
+      "c:buckets/empty": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:buckets/entity_water": {
+        "status": "mapped",
+        "members": 6
+      },
+      "c:buckets/lava": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:buckets/milk": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:buckets/powder_snow": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:buckets/water": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:budding_blocks": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:buds": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:chains": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:chests": {
+        "status": "mapped",
+        "members": 3,
+        "absent_optional_references": [
+          "#forge:chests"
+        ]
+      },
+      "c:chests/ender": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:chests/ender"
+        ]
+      },
+      "c:chests/trapped": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:chests/trapped"
+        ]
+      },
+      "c:chests/wooden": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:chests/wooden"
+        ]
+      },
+      "c:clusters": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:cobblestones": {
+        "status": "mapped",
+        "members": 4,
+        "absent_optional_references": [
+          "#forge:cobblestone"
+        ]
+      },
+      "c:cobblestones/deepslate": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/deepslate"
+        ]
+      },
+      "c:cobblestones/infested": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/infested"
+        ]
+      },
+      "c:cobblestones/mossy": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/mossy"
+        ]
+      },
+      "c:cobblestones/normal": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:cobblestone/normal"
+        ]
+      },
+      "c:concrete_powders": {
+        "status": "mapped",
+        "members": 16
+      },
+      "c:concretes": {
+        "status": "mapped",
+        "members": 16
+      },
+      "c:crops": {
+        "status": "mapped",
+        "members": 10,
+        "absent_optional_references": [
+          "#forge:crops"
+        ]
+      },
+      "c:crops/beetroot": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:crops/beetroot"
+        ]
+      },
+      "c:crops/cactus": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:crops/carrot": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:crops/carrot"
+        ]
+      },
+      "c:crops/cocoa_bean": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:crops/melon": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:crops/nether_wart": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:crops/nether_wart"
+        ]
+      },
+      "c:crops/potato": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:crops/potato"
+        ]
+      },
+      "c:crops/pumpkin": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:crops/sugar_cane": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:crops/wheat": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:crops/wheat"
+        ]
+      },
+      "c:drink_containing/bottle": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:drink_containing/bucket": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:drinks": {
+        "status": "mapped",
+        "members": 4
+      },
+      "c:drinks/honey": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:drinks/juice": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:drinks/magic": {
+        "status": "mapped",
+        "members": 2
+      },
+      "c:drinks/milk": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:drinks/ominous": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:drinks/water": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:drinks/watery": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:dusts": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:dusts"
+        ]
+      },
+      "c:dusts/glowstone": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dusts/glowstone"
+        ]
+      },
+      "c:dusts/redstone": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dusts/redstone"
+        ]
+      },
+      "c:dyed": {
+        "status": "mapped",
+        "members": 162,
+        "covered_as_group": [
+          "minecraft:black_banner",
+          "minecraft:black_bed",
+          "minecraft:blue_banner",
+          "minecraft:blue_bed",
+          "minecraft:brown_banner",
+          "minecraft:brown_bed",
+          "minecraft:cyan_banner",
+          "minecraft:cyan_bed",
+          "minecraft:gray_banner",
+          "minecraft:gray_bed",
+          "minecraft:green_banner",
+          "minecraft:green_bed",
+          "minecraft:light_blue_banner",
+          "minecraft:light_blue_bed",
+          "minecraft:light_gray_banner",
+          "minecraft:light_gray_bed",
+          "minecraft:lime_banner",
+          "minecraft:lime_bed",
+          "minecraft:magenta_banner",
+          "minecraft:magenta_bed",
+          "minecraft:orange_banner",
+          "minecraft:orange_bed",
+          "minecraft:pink_banner",
+          "minecraft:pink_bed",
+          "minecraft:purple_banner",
+          "minecraft:purple_bed",
+          "minecraft:red_banner",
+          "minecraft:red_bed",
+          "minecraft:white_banner",
+          "minecraft:white_bed",
+          "minecraft:yellow_banner",
+          "minecraft:yellow_bed"
+        ]
+      },
+      "c:dyed/black": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:black_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:black_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/black",
+          "#forge:stained_glass/black"
+        ]
+      },
+      "c:dyed/blue": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:blue_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:blue_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/blue",
+          "#forge:stained_glass/blue"
+        ]
+      },
+      "c:dyed/brown": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:brown_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:brown_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/brown",
+          "#forge:stained_glass/brown"
+        ]
+      },
+      "c:dyed/cyan": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:cyan_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:cyan_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/cyan",
+          "#forge:stained_glass/cyan"
+        ]
+      },
+      "c:dyed/gray": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:gray_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:gray_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/gray",
+          "#forge:stained_glass/gray"
+        ]
+      },
+      "c:dyed/green": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:green_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:green_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/green",
+          "#forge:stained_glass/green"
+        ]
+      },
+      "c:dyed/light_blue": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:light_blue_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:light_blue_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/light_blue",
+          "#forge:stained_glass/light_blue"
+        ]
+      },
+      "c:dyed/light_gray": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:light_gray_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:light_gray_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/light_gray",
+          "#forge:stained_glass/light_gray"
+        ]
+      },
+      "c:dyed/lime": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:lime_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:lime_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/lime",
+          "#forge:stained_glass/lime"
+        ]
+      },
+      "c:dyed/magenta": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:magenta_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:magenta_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/magenta",
+          "#forge:stained_glass/magenta"
+        ]
+      },
+      "c:dyed/orange": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:orange_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:orange_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/orange",
+          "#forge:stained_glass/orange"
+        ]
+      },
+      "c:dyed/pink": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:pink_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:pink_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/pink",
+          "#forge:stained_glass/pink"
+        ]
+      },
+      "c:dyed/purple": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:purple_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:purple_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/purple",
+          "#forge:stained_glass/purple"
+        ]
+      },
+      "c:dyed/red": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:red_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:red_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/red",
+          "#forge:stained_glass/red"
+        ]
+      },
+      "c:dyed/white": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:white_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:white_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/white",
+          "#forge:stained_glass/white"
+        ]
+      },
+      "c:dyed/yellow": {
+        "status": "partial",
+        "members": 10,
+        "mapping_notes": {
+          "minecraft:yellow_banner": "基岩版 minecraft:banner 共用该 ID，单独匹配此 Java 变体会扩大成员范围",
+          "minecraft:yellow_bed": "基岩版 minecraft:bed 共用该 ID，单独匹配此 Java 变体会扩大成员范围"
+        },
+        "absent_optional_references": [
+          "#forge:glass/yellow",
+          "#forge:stained_glass/yellow"
+        ]
+      },
+      "c:dyes": {
+        "status": "mapped",
+        "members": 16
+      },
+      "c:dyes/black": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/black"
+        ]
+      },
+      "c:dyes/blue": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/blue"
+        ]
+      },
+      "c:dyes/brown": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/brown"
+        ]
+      },
+      "c:dyes/cyan": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/cyan"
+        ]
+      },
+      "c:dyes/gray": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/gray"
+        ]
+      },
+      "c:dyes/green": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/green"
+        ]
+      },
+      "c:dyes/light_blue": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/light_blue"
+        ]
+      },
+      "c:dyes/light_gray": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/light_gray"
+        ]
+      },
+      "c:dyes/lime": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/lime"
+        ]
+      },
+      "c:dyes/magenta": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/magenta"
+        ]
+      },
+      "c:dyes/orange": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/orange"
+        ]
+      },
+      "c:dyes/pink": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/pink"
+        ]
+      },
+      "c:dyes/purple": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/purple"
+        ]
+      },
+      "c:dyes/red": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/red"
+        ]
+      },
+      "c:dyes/white": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/white"
+        ]
+      },
+      "c:dyes/yellow": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:dyes/yellow"
+        ]
+      },
+      "c:eggs": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:enchantables": {
+        "status": "mapped",
+        "members": 76
+      },
+      "c:end_stones": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:end_stones"
+        ]
+      },
+      "c:ender_pearls": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ender_pearls"
+        ]
+      },
+      "c:feathers": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:feathers"
+        ]
+      },
+      "c:fence_gates": {
+        "status": "mapped",
+        "members": 11,
+        "absent_optional_references": [
+          "#forge:fence_gates"
+        ]
+      },
+      "c:fence_gates/wooden": {
+        "status": "mapped",
+        "members": 11,
+        "absent_optional_references": [
+          "#forge:fence_gates/wooden"
+        ]
+      },
+      "c:fences": {
+        "status": "mapped",
+        "members": 12,
+        "absent_optional_references": [
+          "#forge:fences"
+        ]
+      },
+      "c:fences/nether_brick": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:fences/nether_brick"
+        ]
+      },
+      "c:fences/wooden": {
+        "status": "mapped",
+        "members": 11,
+        "absent_optional_references": [
+          "#forge:fences/wooden"
+        ]
+      },
+      "c:fertilizers": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:foods": {
+        "status": "mapped",
+        "members": 42
+      },
+      "c:foods/berry": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#c:foods/berries"
+        ]
+      },
+      "c:foods/bread": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:foods/breads"
+        ]
+      },
+      "c:foods/candy": {
+        "status": "empty",
+        "members": 0,
+        "absent_optional_references": [
+          "#c:foods/candies"
+        ]
+      },
+      "c:foods/cooked_fish": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#c:foods/cooked_fishes"
+        ]
+      },
+      "c:foods/cooked_meat": {
+        "status": "mapped",
+        "members": 5,
+        "absent_optional_references": [
+          "#c:foods/cooked_meats"
+        ]
+      },
+      "c:foods/cookie": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:foods/cookies"
+        ]
+      },
+      "c:foods/dough": {
+        "status": "empty",
+        "members": 0,
+        "absent_optional_references": [
+          "#c:foods/doughs"
+        ]
+      },
+      "c:foods/edible_when_placed": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:foods/food_poisoning": {
+        "status": "mapped",
+        "members": 5
+      },
+      "c:foods/fruit": {
+        "status": "mapped",
+        "members": 5,
+        "absent_optional_references": [
+          "#c:foods/fruits"
+        ]
+      },
+      "c:foods/golden": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:foods/pie": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:foods/raw_fish": {
+        "status": "mapped",
+        "members": 4,
+        "absent_optional_references": [
+          "#c:foods/raw_fishes"
+        ]
+      },
+      "c:foods/raw_meat": {
+        "status": "mapped",
+        "members": 5,
+        "absent_optional_references": [
+          "#c:foods/raw_meats"
+        ]
+      },
+      "c:foods/soup": {
+        "status": "mapped",
+        "members": 4,
+        "absent_optional_references": [
+          "#c:foods/soups"
+        ]
+      },
+      "c:foods/vegetable": {
+        "status": "mapped",
+        "members": 4,
+        "absent_optional_references": [
+          "#c:foods/vegetables"
+        ]
+      },
+      "c:gems": {
+        "status": "mapped",
+        "members": 6,
+        "absent_optional_references": [
+          "#forge:gems"
+        ]
+      },
+      "c:gems/amethyst": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gems/amethyst"
+        ]
+      },
+      "c:gems/diamond": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gems/diamond"
+        ]
+      },
+      "c:gems/emerald": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gems/emerald"
+        ]
+      },
+      "c:gems/lapis": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gems/lapis"
+        ]
+      },
+      "c:gems/prismarine": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gems/prismarine"
+        ]
+      },
+      "c:gems/quartz": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gems/quartz"
+        ]
+      },
+      "c:glass_blocks": {
+        "status": "mapped",
+        "members": 18,
+        "absent_optional_references": [
+          "#forge:glass"
+        ]
+      },
+      "c:glass_blocks/cheap": {
+        "status": "mapped",
+        "members": 17,
+        "absent_optional_references": [
+          "#forge:glass_silica"
+        ]
+      },
+      "c:glass_blocks/colorless": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:glass_colorless"
+        ]
+      },
+      "c:glass_blocks/tinted": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:glass_tinted"
+        ]
+      },
+      "c:glass_panes": {
+        "status": "mapped",
+        "members": 17
+      },
+      "c:glass_panes/colorless": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:glass_panes_colorless"
+        ]
+      },
+      "c:glazed_terracottas": {
+        "status": "mapped",
+        "members": 16
+      },
+      "c:gravels": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gravel"
+        ]
+      },
+      "c:gunpowders": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:gunpowder"
+        ]
+      },
+      "c:hidden_from_recipe_viewers": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:ingots": {
+        "status": "mapped",
+        "members": 4,
+        "absent_optional_references": [
+          "#forge:ingots"
+        ]
+      },
+      "c:ingots/copper": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ingots/copper"
+        ]
+      },
+      "c:ingots/gold": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ingots/gold"
+        ]
+      },
+      "c:ingots/iron": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ingots/iron"
+        ]
+      },
+      "c:ingots/netherite": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ingots/netherite"
+        ]
+      },
+      "c:leathers": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:leather"
+        ]
+      },
+      "c:loom_patterns": {
+        "status": "mapped",
+        "members": 8
+      },
+      "c:mushrooms": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:mushrooms"
+        ]
+      },
+      "c:music_discs": {
+        "status": "mapped",
+        "members": 19
+      },
+      "c:nether_stars": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:nether_stars"
+        ]
+      },
+      "c:netherracks": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:netherrack"
+        ]
+      },
+      "c:nuggets": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:nuggets"
+        ]
+      },
+      "c:nuggets/gold": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:nuggets/gold"
+        ]
+      },
+      "c:nuggets/iron": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:nuggets/iron"
+        ]
+      },
+      "c:obsidians": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:obsidian"
+        ]
+      },
+      "c:obsidians/crying": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:obsidians/normal": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:ore_bearing_ground/deepslate": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_bearing_ground/deepslate"
+        ]
+      },
+      "c:ore_bearing_ground/netherrack": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_bearing_ground/netherrack"
+        ]
+      },
+      "c:ore_bearing_ground/stone": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_bearing_ground/stone"
+        ]
+      },
+      "c:ore_rates/dense": {
+        "status": "mapped",
+        "members": 6,
+        "absent_optional_references": [
+          "#forge:ore_rates/dense"
+        ]
+      },
+      "c:ore_rates/singular": {
+        "status": "mapped",
+        "members": 12,
+        "absent_optional_references": [
+          "#forge:ore_rates/singular"
+        ]
+      },
+      "c:ore_rates/sparse": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ore_rates/sparse"
+        ]
+      },
+      "c:ores": {
+        "status": "mapped",
+        "members": 19,
+        "absent_optional_references": [
+          "#forge:ores"
+        ]
+      },
+      "c:ores/coal": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/coal"
+        ]
+      },
+      "c:ores/copper": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/copper"
+        ]
+      },
+      "c:ores/diamond": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/diamond"
+        ]
+      },
+      "c:ores/emerald": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/emerald"
+        ]
+      },
+      "c:ores/gold": {
+        "status": "mapped",
+        "members": 3,
+        "absent_optional_references": [
+          "#forge:ores/gold"
+        ]
+      },
+      "c:ores/iron": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/iron"
+        ]
+      },
+      "c:ores/lapis": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/lapis"
+        ]
+      },
+      "c:ores/netherite_scrap": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ores/netherite_scrap"
+        ]
+      },
+      "c:ores/quartz": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:ores/quartz"
+        ]
+      },
+      "c:ores/redstone": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores/redstone"
+        ]
+      },
+      "c:ores_in_ground/deepslate": {
+        "status": "mapped",
+        "members": 8,
+        "absent_optional_references": [
+          "#forge:ores_in_ground/deepslate"
+        ]
+      },
+      "c:ores_in_ground/netherrack": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:ores_in_ground/netherrack"
+        ]
+      },
+      "c:ores_in_ground/stone": {
+        "status": "mapped",
+        "members": 8,
+        "absent_optional_references": [
+          "#forge:ores_in_ground/stone"
+        ]
+      },
+      "c:player_workstations/crafting_tables": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:player_workstations/furnaces": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:potions": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:potions/bottle": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:pumpkins": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:pumpkins/carved": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:pumpkins/jack_o_lanterns": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:pumpkins/normal": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:raw_materials": {
+        "status": "mapped",
+        "members": 3,
+        "absent_optional_references": [
+          "#forge:raw_materials"
+        ]
+      },
+      "c:raw_materials/copper": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:raw_materials/copper"
+        ]
+      },
+      "c:raw_materials/gold": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:raw_materials/gold"
+        ]
+      },
+      "c:raw_materials/iron": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:raw_materials/iron"
+        ]
+      },
+      "c:rods": {
+        "status": "mapped",
+        "members": 3,
+        "absent_optional_references": [
+          "#forge:rods"
+        ]
+      },
+      "c:rods/blaze": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:rods/blaze"
+        ]
+      },
+      "c:rods/breeze": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:rods/wooden": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:rods/wooden"
+        ]
+      },
+      "c:ropes": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:sands": {
+        "status": "mapped",
+        "members": 2,
+        "absent_optional_references": [
+          "#forge:sand"
+        ]
+      },
+      "c:sands/colorless": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:sand/colorless"
+        ]
+      },
+      "c:sands/red": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:sand/red"
+        ]
+      },
+      "c:sandstone/blocks": {
+        "status": "mapped",
+        "members": 8,
+        "absent_optional_references": [
+          "#forge:sandstone"
+        ]
+      },
+      "c:sandstone/red_blocks": {
+        "status": "mapped",
+        "members": 4
+      },
+      "c:sandstone/red_slabs": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:sandstone/red_stairs": {
+        "status": "mapped",
+        "members": 2
+      },
+      "c:sandstone/slabs": {
+        "status": "mapped",
+        "members": 6
+      },
+      "c:sandstone/stairs": {
+        "status": "mapped",
+        "members": 4
+      },
+      "c:sandstone/uncolored_blocks": {
+        "status": "mapped",
+        "members": 4
+      },
+      "c:sandstone/uncolored_slabs": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:sandstone/uncolored_stairs": {
+        "status": "mapped",
+        "members": 2
+      },
+      "c:seeds": {
+        "status": "mapped",
+        "members": 5,
+        "absent_optional_references": [
+          "#forge:seeds"
+        ]
+      },
+      "c:seeds/beetroot": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:seeds/beetroot"
+        ]
+      },
+      "c:seeds/melon": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:seeds/melon"
+        ]
+      },
+      "c:seeds/pumpkin": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:seeds/pumpkin"
+        ]
+      },
+      "c:seeds/torchflower": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:seeds/wheat": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:seeds/wheat"
+        ]
+      },
+      "c:shulker_boxes": {
+        "status": "mapped",
+        "members": 17
+      },
+      "c:slime_balls": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:slime_balls"
+        ]
+      },
+      "c:slimeballs": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:stones": {
+        "status": "mapped",
+        "members": 6,
+        "absent_optional_references": [
+          "#forge:stone"
+        ]
+      },
+      "c:storage_blocks": {
+        "status": "mapped",
+        "members": 16,
+        "absent_optional_references": [
+          "#forge:storage_blocks"
+        ]
+      },
+      "c:storage_blocks/bone_meal": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:storage_blocks/coal": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/coal"
+        ]
+      },
+      "c:storage_blocks/copper": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/copper"
+        ]
+      },
+      "c:storage_blocks/diamond": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/diamond"
+        ]
+      },
+      "c:storage_blocks/dried_kelp": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:storage_blocks/emerald": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/emerald"
+        ]
+      },
+      "c:storage_blocks/gold": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/gold"
+        ]
+      },
+      "c:storage_blocks/iron": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/iron"
+        ]
+      },
+      "c:storage_blocks/lapis": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/lapis"
+        ]
+      },
+      "c:storage_blocks/netherite": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/netherite"
+        ]
+      },
+      "c:storage_blocks/raw_copper": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/raw_copper"
+        ]
+      },
+      "c:storage_blocks/raw_gold": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/raw_gold"
+        ]
+      },
+      "c:storage_blocks/raw_iron": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/raw_iron"
+        ]
+      },
+      "c:storage_blocks/redstone": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:storage_blocks/redstone"
+        ]
+      },
+      "c:storage_blocks/slime": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:storage_blocks/wheat": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:strings": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#forge:strings"
+        ]
+      },
+      "c:stripped_logs": {
+        "status": "mapped",
+        "members": 11
+      },
+      "c:stripped_woods": {
+        "status": "mapped",
+        "members": 10
+      },
+      "c:tools": {
+        "status": "mapped",
+        "members": 39,
+        "absent_optional_references": [
+          "#forge:tools"
+        ]
+      },
+      "c:tools/bow": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:tools/bows",
+          "#forge:tools/bows"
+        ]
+      },
+      "c:tools/brush": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:tools/brushes",
+          "#forge:tools/brushes"
+        ]
+      },
+      "c:tools/crossbow": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:tools/crossbows",
+          "#forge:tools/crossbows"
+        ]
+      },
+      "c:tools/fishing_rod": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:tools/fishing_rods",
+          "#forge:tools/fishing_rods"
+        ]
+      },
+      "c:tools/igniter": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:tools/mace": {
+        "status": "mapped",
+        "members": 1
+      },
+      "c:tools/melee_weapon": {
+        "status": "mapped",
+        "members": 14
+      },
+      "c:tools/mining_tool": {
+        "status": "mapped",
+        "members": 6
+      },
+      "c:tools/ranged_weapon": {
+        "status": "mapped",
+        "members": 3
+      },
+      "c:tools/shear": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:tools/shears",
+          "#forge:shears",
+          "#forge:tools/shears"
+        ]
+      },
+      "c:tools/shield": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:tools/shields",
+          "#forge:tools/shields"
+        ]
+      },
+      "c:tools/spear": {
+        "status": "mapped",
+        "members": 1,
+        "absent_optional_references": [
+          "#c:tools/tridents",
+          "#forge:tools/tridents"
+        ]
+      },
+      "c:tools/wrench": {
+        "status": "empty",
+        "members": 0
+      },
+      "c:villager_job_sites": {
+        "status": "mapped",
+        "members": 13
+      },
+      "minecraft:armadillo_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:axes": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:axolotl_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:bee_food": {
+        "status": "mapped",
+        "members": 26
+      },
+      "minecraft:camel_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:cat_food": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:chest_armor": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:chicken_food": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:coal_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:copper_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:cow_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:diamond_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:emerald_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:enchantable/armor": {
+        "status": "mapped",
+        "members": 25
+      },
+      "minecraft:enchantable/bow": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:enchantable/chest_armor": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:enchantable/crossbow": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:enchantable/durability": {
+        "status": "mapped",
+        "members": 67
+      },
+      "minecraft:enchantable/equippable": {
+        "status": "mapped",
+        "members": 34
+      },
+      "minecraft:enchantable/fire_aspect": {
+        "status": "mapped",
+        "members": 7
+      },
+      "minecraft:enchantable/fishing": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:enchantable/foot_armor": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:enchantable/head_armor": {
+        "status": "mapped",
+        "members": 7
+      },
+      "minecraft:enchantable/leg_armor": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:enchantable/mace": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:enchantable/mining": {
+        "status": "mapped",
+        "members": 25
+      },
+      "minecraft:enchantable/mining_loot": {
+        "status": "mapped",
+        "members": 24
+      },
+      "minecraft:enchantable/sharp_weapon": {
+        "status": "mapped",
+        "members": 12
+      },
+      "minecraft:enchantable/sword": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:enchantable/trident": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:enchantable/vanishing": {
+        "status": "mapped",
+        "members": 76
+      },
+      "minecraft:enchantable/weapon": {
+        "status": "mapped",
+        "members": 13
+      },
+      "minecraft:flowers": {
+        "status": "mapped",
+        "members": 26
+      },
+      "minecraft:foot_armor": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:fox_food": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:frog_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:goat_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:gold_ores": {
+        "status": "mapped",
+        "members": 3
+      },
+      "minecraft:head_armor": {
+        "status": "mapped",
+        "members": 7
+      },
+      "minecraft:hoes": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:hoglin_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:horse_food": {
+        "status": "mapped",
+        "members": 7
+      },
+      "minecraft:iron_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:lapis_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:leg_armor": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:llama_food": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:meat": {
+        "status": "mapped",
+        "members": 11
+      },
+      "minecraft:ocelot_food": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:panda_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:parrot_food": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:pickaxes": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:pig_food": {
+        "status": "mapped",
+        "members": 3
+      },
+      "minecraft:piglin_food": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:rabbit_food": {
+        "status": "mapped",
+        "members": 3
+      },
+      "minecraft:redstone_ores": {
+        "status": "mapped",
+        "members": 2
+      },
+      "minecraft:sheep_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:shovels": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:skulls": {
+        "status": "mapped",
+        "members": 7
+      },
+      "minecraft:small_flowers": {
+        "status": "mapped",
+        "members": 14
+      },
+      "minecraft:sniffer_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:strider_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:swords": {
+        "status": "mapped",
+        "members": 6
+      },
+      "minecraft:tall_flowers": {
+        "status": "mapped",
+        "members": 5
+      },
+      "minecraft:turtle_food": {
+        "status": "mapped",
+        "members": 1
+      },
+      "minecraft:wolf_food": {
+        "status": "mapped",
+        "members": 11
+      },
+      "minecraft:wooden_fences": {
+        "status": "mapped",
+        "members": 11
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:ores/quartz",
+  "items": [
+    "minecraft:quartz_ore"
+  ]
+}

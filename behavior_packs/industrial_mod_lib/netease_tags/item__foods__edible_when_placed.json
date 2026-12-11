@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:foods/edible_when_placed",
+  "items": [
+    "minecraft:cake"
+  ]
+}

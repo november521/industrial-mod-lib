@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "c:tools/ranged_weapon",
+  "items": [
+    "minecraft:bow",
+    "minecraft:crossbow",
+    "minecraft:trident"
+  ]
+}

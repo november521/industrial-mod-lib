@@ -1,0 +1,4 @@
+behavior_packs/industrial_mod_lib/netease_tags/*.json text eol=lf
+tools/common_tags/*.json text eol=lf
+docs/common-tags-coverage.json text eol=lf
+docs/common-tags-index.md text eol=lf

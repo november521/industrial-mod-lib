@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "c:ores/redstone",
+  "items": [
+    "minecraft:deepslate_redstone_ore",
+    "minecraft:lit_deepslate_redstone_ore",
+    "minecraft:lit_redstone_ore",
+    "minecraft:redstone_ore"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:bricks",
+  "items": [
+    "#c:bricks/nether",
+    "#c:bricks/normal"
+  ]
+}

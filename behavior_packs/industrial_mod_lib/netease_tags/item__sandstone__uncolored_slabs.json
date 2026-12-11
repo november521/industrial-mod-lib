@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "c:sandstone/uncolored_slabs",
+  "items": [
+    "minecraft:cut_sandstone_slab",
+    "minecraft:sandstone_slab",
+    "minecraft:smooth_sandstone_slab"
+  ]
+}

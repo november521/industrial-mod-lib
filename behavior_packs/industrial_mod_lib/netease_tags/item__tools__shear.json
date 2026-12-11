@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:tools/shear",
+  "items": [
+    "minecraft:shears"
+  ]
+}

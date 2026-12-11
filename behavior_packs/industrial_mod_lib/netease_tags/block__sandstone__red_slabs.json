@@ -1,0 +1,12 @@
+{
+  "type": "block",
+  "identifier": "c:sandstone/red_slabs",
+  "items": [
+    "minecraft:cut_red_sandstone_double_slab",
+    "minecraft:cut_red_sandstone_slab",
+    "minecraft:red_sandstone_double_slab",
+    "minecraft:red_sandstone_slab",
+    "minecraft:smooth_red_sandstone_double_slab",
+    "minecraft:smooth_red_sandstone_slab"
+  ]
+}

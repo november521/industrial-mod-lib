@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:fences/nether_brick",
+  "items": [
+    "minecraft:nether_brick_fence"
+  ]
+}

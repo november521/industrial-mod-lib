@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "c:obsidians",
+  "items": [
+    "#c:obsidians/crying",
+    "#c:obsidians/normal"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "c:fences",
+  "items": [
+    "#c:fences/nether_brick",
+    "#c:fences/wooden"
+  ]
+}
