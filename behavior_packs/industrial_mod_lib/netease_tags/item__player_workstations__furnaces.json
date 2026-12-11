@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:player_workstations/furnaces",
+  "items": [
+    "minecraft:furnace"
+  ]
+}

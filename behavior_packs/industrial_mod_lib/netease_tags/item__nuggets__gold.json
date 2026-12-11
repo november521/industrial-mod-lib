@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:nuggets/gold",
+  "items": [
+    "minecraft:gold_nugget"
+  ]
+}

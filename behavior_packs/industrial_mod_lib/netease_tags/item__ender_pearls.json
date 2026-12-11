@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:ender_pearls",
+  "items": [
+    "minecraft:ender_pearl"
+  ]
+}

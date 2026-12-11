@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:ores/lapis",
+  "items": [
+    "minecraft:deepslate_lapis_ore",
+    "minecraft:lapis_ore"
+  ]
+}

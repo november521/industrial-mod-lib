@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:dusts/glowstone",
+  "items": [
+    "minecraft:glowstone_dust"
+  ]
+}

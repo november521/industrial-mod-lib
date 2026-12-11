@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:storage_blocks/netherite",
+  "items": [
+    "minecraft:netherite_block"
+  ]
+}

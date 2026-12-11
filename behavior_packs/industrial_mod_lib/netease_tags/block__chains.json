@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:chains",
+  "items": [
+    "minecraft:iron_chain"
+  ]
+}

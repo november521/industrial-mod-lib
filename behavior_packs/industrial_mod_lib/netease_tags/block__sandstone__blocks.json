@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "c:sandstone/blocks",
+  "items": [
+    "#c:sandstone/red_blocks",
+    "#c:sandstone/uncolored_blocks"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "c:sandstone/red_blocks",
+  "items": [
+    "minecraft:chiseled_red_sandstone",
+    "minecraft:cut_red_sandstone",
+    "minecraft:red_sandstone",
+    "minecraft:smooth_red_sandstone"
+  ]
+}

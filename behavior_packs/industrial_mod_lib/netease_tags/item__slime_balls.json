@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:slime_balls",
+  "items": [
+    "#c:slimeballs",
+    "minecraft:slime_ball"
+  ]
+}

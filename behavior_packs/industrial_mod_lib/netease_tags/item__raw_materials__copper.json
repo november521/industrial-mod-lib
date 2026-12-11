@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:raw_materials/copper",
+  "items": [
+    "minecraft:raw_copper"
+  ]
+}

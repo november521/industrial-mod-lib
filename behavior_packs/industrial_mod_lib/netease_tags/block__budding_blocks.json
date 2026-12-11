@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:budding_blocks",
+  "items": [
+    "minecraft:budding_amethyst"
+  ]
+}

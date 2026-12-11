@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:crops/melon",
+  "items": [
+    "minecraft:melon_block"
+  ]
+}

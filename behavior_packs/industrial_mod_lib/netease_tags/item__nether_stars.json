@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:nether_stars",
+  "items": [
+    "minecraft:nether_star"
+  ]
+}

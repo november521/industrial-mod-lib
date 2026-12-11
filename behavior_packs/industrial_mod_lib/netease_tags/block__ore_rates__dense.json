@@ -1,0 +1,14 @@
+{
+  "type": "block",
+  "identifier": "c:ore_rates/dense",
+  "items": [
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore",
+    "minecraft:deepslate_lapis_ore",
+    "minecraft:deepslate_redstone_ore",
+    "minecraft:lapis_ore",
+    "minecraft:lit_deepslate_redstone_ore",
+    "minecraft:lit_redstone_ore",
+    "minecraft:redstone_ore"
+  ]
+}

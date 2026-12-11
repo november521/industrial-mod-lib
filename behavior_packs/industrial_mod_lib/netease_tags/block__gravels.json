@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:gravels",
+  "items": [
+    "minecraft:gravel"
+  ]
+}

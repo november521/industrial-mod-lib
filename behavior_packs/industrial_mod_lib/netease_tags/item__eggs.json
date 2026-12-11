@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:eggs",
+  "items": [
+    "minecraft:egg"
+  ]
+}

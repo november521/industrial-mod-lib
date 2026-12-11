@@ -1,0 +1,13 @@
+{
+  "type": "item",
+  "identifier": "c:drinks",
+  "items": [
+    "#c:drinks/honey",
+    "#c:drinks/juice",
+    "#c:drinks/magic",
+    "#c:drinks/milk",
+    "#c:drinks/ominous",
+    "#c:drinks/water",
+    "#c:drinks/watery"
+  ]
+}

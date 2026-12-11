@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:gems/amethyst",
+  "items": [
+    "minecraft:amethyst_shard"
+  ]
+}

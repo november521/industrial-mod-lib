@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:player_workstations/crafting_tables",
+  "items": [
+    "minecraft:crafting_table"
+  ]
+}

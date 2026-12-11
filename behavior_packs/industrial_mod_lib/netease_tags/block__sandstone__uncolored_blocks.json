@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "c:sandstone/uncolored_blocks",
+  "items": [
+    "minecraft:chiseled_sandstone",
+    "minecraft:cut_sandstone",
+    "minecraft:sandstone",
+    "minecraft:smooth_sandstone"
+  ]
+}

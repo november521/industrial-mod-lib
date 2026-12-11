@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:ores/coal",
+  "items": [
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore"
+  ]
+}

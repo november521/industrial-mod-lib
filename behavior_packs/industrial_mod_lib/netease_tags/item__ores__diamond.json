@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:ores/diamond",
+  "items": [
+    "minecraft:deepslate_diamond_ore",
+    "minecraft:diamond_ore"
+  ]
+}

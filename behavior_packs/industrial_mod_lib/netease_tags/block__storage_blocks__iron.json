@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:storage_blocks/iron",
+  "items": [
+    "minecraft:iron_block"
+  ]
+}

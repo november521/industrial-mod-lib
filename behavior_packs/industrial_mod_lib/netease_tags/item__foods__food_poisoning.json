@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "c:foods/food_poisoning",
+  "items": [
+    "minecraft:chicken",
+    "minecraft:poisonous_potato",
+    "minecraft:pufferfish",
+    "minecraft:rotten_flesh",
+    "minecraft:spider_eye"
+  ]
+}

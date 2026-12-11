@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:clusters",
+  "items": [
+    "minecraft:amethyst_cluster"
+  ]
+}

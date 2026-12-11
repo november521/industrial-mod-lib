@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:seeds/melon",
+  "items": [
+    "minecraft:melon_seeds"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:ores/netherite_scrap",
+  "items": [
+    "minecraft:ancient_debris"
+  ]
+}

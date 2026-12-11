@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "c:sandstone/uncolored_stairs",
+  "items": [
+    "minecraft:sandstone_stairs",
+    "minecraft:smooth_sandstone_stairs"
+  ]
+}

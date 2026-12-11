@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FE Companion Resources",
+    "description": "Resource pack for MC Studio local import",
+    "uuid": "1a81c0f4-b37f-4843-a769-6799e6dd73c4",
+    "version": [
+      0,
+      3,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      19,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "40df9c1b-994e-481f-a58e-49444cc354b5",
+      "version": [
+        0,
+        3,
+        0
+      ]
+    }
+  ]
+}

@@ -19,6 +19,9 @@ class Engine:
     def CreateBlockInfo(self, level):
         return self
 
+    def CreateBlockState(self, level):
+        return self
+
     def CreateBlockEntityData(self, level):
         return self
 
@@ -40,6 +43,11 @@ with patch.dict(sys.modules, {
     api.__name__: api,
 }):
     from IndustrialModLibScripts.server import EnergySystem
+    # patch.dict restores the entire import cache. Keep the library modules so
+    # consumers and the service use the same FluidStack class, as in the game.
+    library_modules = {name: module for name, module in sys.modules.items()
+                       if name == "IndustrialModLibScripts" or name.startswith("IndustrialModLibScripts.")}
+sys.modules.update(library_modules)
 
 
 class CapabilityTests(unittest.TestCase):

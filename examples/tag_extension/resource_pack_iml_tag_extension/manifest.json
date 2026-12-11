@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "IML 公共标签测试资源",
+    "description": "跨模组铁锭标签验收",
+    "uuid": "00c17ec8-b493-4e24-b6ac-29f6a32f2d74",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      130
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ec2e1add-5f1f-4b98-a7c7-ba87d987a09b",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

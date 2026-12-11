@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:drinks/honey",
+  "items": [
+    "minecraft:honey_bottle"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:storage_blocks/dried_kelp",
+  "items": [
+    "minecraft:dried_kelp_block"
+  ]
+}

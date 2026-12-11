@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:strings",
+  "items": [
+    "minecraft:string"
+  ]
+}

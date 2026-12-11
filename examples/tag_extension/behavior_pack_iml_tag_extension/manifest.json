@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "IML 公共标签测试",
+    "description": "跨模组铁锭标签验收",
+    "uuid": "5a989c2a-e372-4d49-9704-05460fb88b1f",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      130
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "33b28268-d561-442b-9002-1fdcc577a200",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "b127e51b-699b-45bd-b82b-8b1169c87502",
+      "version": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "uuid": "00c17ec8-b493-4e24-b6ac-29f6a32f2d74",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

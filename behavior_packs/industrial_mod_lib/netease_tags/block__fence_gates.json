@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:fence_gates",
+  "items": [
+    "#c:fence_gates/wooden"
+  ]
+}

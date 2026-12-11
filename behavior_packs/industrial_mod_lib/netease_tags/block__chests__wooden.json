@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "c:chests/wooden",
+  "items": [
+    "minecraft:chest",
+    "minecraft:trapped_chest"
+  ]
+}

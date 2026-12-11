@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:rods/blaze",
+  "items": [
+    "minecraft:blaze_rod"
+  ]
+}

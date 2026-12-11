@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:gems/lapis",
+  "items": [
+    "minecraft:lapis_lazuli"
+  ]
+}

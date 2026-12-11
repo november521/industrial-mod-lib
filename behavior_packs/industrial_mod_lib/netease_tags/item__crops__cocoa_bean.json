@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:crops/cocoa_bean",
+  "items": [
+    "minecraft:cocoa_beans"
+  ]
+}

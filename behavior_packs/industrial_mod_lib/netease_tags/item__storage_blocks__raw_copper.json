@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:storage_blocks/raw_copper",
+  "items": [
+    "minecraft:raw_copper_block"
+  ]
+}

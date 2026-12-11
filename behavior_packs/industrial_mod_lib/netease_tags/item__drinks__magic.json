@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:drinks/magic",
+  "items": [
+    "#c:drinks/ominous",
+    "minecraft:potion"
+  ]
+}

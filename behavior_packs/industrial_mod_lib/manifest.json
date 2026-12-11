@@ -2,12 +2,12 @@
   "format_version": 2,
   "header": {
     "name": "工业模组通用前置库",
-    "description": "Shared energy API for NetEase ModSDK",
+    "description": "工业模组公共标签与能源、物品、流体端口",
     "uuid": "b127e51b-699b-45bd-b82b-8b1169c87502",
     "version": [
       0,
-      1,
-      5
+      3,
+      0
     ],
     "min_engine_version": [
       1,
@@ -21,8 +21,8 @@
       "uuid": "9f4cee65-56c3-450c-81c4-ac5f1fcd4516",
       "version": [
         0,
-        1,
-        5
+        3,
+        0
       ]
     }
   ]

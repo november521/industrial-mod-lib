@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:cobblestones/deepslate",
+  "items": [
+    "minecraft:cobbled_deepslate"
+  ]
+}

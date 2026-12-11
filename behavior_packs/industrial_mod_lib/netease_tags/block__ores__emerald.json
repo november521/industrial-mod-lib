@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "c:ores/emerald",
+  "items": [
+    "minecraft:deepslate_emerald_ore",
+    "minecraft:emerald_ore"
+  ]
+}

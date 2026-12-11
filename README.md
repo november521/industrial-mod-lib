@@ -4,11 +4,15 @@ Industrial Mod Lib（IML）是面向网易《我的世界》基岩版 ModSDK 的
 
 ## 安装与接入
 
-前置行为包位于 `behavior_packs/industrial_mod_lib`。当前验收包为 **0.1.5**，服务端入口为 `GetSystem("fe", "energy")`，接口版本为 `api_version = 1`。
+当前测试包为 **0.3.0**。新增多罐方块流体处理器、带组件的流体栈和原版炼药锅端口。前置行为包位于 `behavior_packs/industrial_mod_lib`，服务端入口为 `GetSystem("fe", "energy")`，接口版本为 `api_version = 1`。0.2.0 的公共标签已通过实机验收。[下载 IML 0.3.0](mcstudio-test/current/IML-library-0.3.0.zip)
 
 - [第三方接入指南](docs/API.md)包含依赖清单、注册时机、版本检查以及三类端口的代码示例。
 - [示例与游戏内操作](examples/README.md)包含独立的发电机示例及电池、储罐和导管示例。三个可导入的 ZIP 在[验收目录](mcstudio-test/acceptance)。
 - [验收记录](docs/TESTING.md)列出已通过和待实测项目。[交接记录](docs/HANDOFF.md)说明本阶段成果及后续范围。
+
+## 公共物品与方块标签
+
+[标签索引](docs/common-tags-index.md) · [接入与生成说明](docs/COMMON_TAGS.md) · [逐项覆盖报告](docs/common-tags-coverage.json)
 
 ## 内置原版容器
 

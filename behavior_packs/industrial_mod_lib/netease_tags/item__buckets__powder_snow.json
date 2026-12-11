@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:buckets/powder_snow",
+  "items": [
+    "minecraft:powder_snow_bucket"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "c:ores/copper",
+  "items": [
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore"
+  ]
+}

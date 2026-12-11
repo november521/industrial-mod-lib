@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:pumpkins/jack_o_lanterns",
+  "items": [
+    "minecraft:lit_pumpkin"
+  ]
+}

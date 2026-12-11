@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "c:storage_blocks/diamond",
+  "items": [
+    "minecraft:diamond_block"
+  ]
+}

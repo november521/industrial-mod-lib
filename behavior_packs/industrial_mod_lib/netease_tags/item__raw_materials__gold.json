@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "c:raw_materials/gold",
+  "items": [
+    "minecraft:raw_gold"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "c:foods/golden",
+  "items": [
+    "minecraft:enchanted_golden_apple",
+    "minecraft:golden_apple",
+    "minecraft:golden_carrot"
+  ]
+}

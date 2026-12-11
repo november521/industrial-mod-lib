@@ -1,0 +1,12 @@
+{
+  "type": "block",
+  "identifier": "c:stones",
+  "items": [
+    "minecraft:andesite",
+    "minecraft:deepslate",
+    "minecraft:diorite",
+    "minecraft:granite",
+    "minecraft:stone",
+    "minecraft:tuff"
+  ]
+}
